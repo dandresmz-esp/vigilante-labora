@@ -1,6 +1,6 @@
 # Plazas de talleres: qué hacer hoy
 
-Última comprobación: 27/11/2026 15:01 (hora peninsular).
+Última comprobación: 30/11/2026 16:41 (hora peninsular).
 
 **Vigilancia incompleta en: almussafes, picassent, tavernes de la valldigna, xirivella.** Puede haber anuncios aún no detectados.
 
@@ -8,9 +8,7 @@
 
 ## Plazo abierto: presenta la solicitud
 
-- **Silla** — Anuncio oficial
-  - Plazo: 2026-11-24 a 2026-11-27
-  - [Abrir el anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=132707&modo=guardar)
+No hay convocatorias con plazo abierto confirmado en las fuentes vigiladas.
 
 ## Revisar hoy: plazo sin confirmar
 
@@ -90,10 +88,6 @@
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://betera.sedelectronica.es/preview-document/3b5134d0-3fca-4606-b277-a7b1153f02a5)
 
-- **Carlet** — COMUNICACIÓN DE SELECCIÓN DOCENTE EXPEDIENTE FESTA/2025/7/46 4469/2025 Subvencions Sol·licitades a Una altra Administració Anuncis COMUNICACIÓN DE SELECCIÓN DOCENTE EXPEDIENTE FESTA/2025/7/46 30/10/2026
-  - Plazo: Plazo por confirmar en el anuncio
-  - [Abrir el anuncio oficial](https://carlet.sedelectronica.es/preview-document/00ff8537-5b52-479f-b72b-f847033f61fe)
-
 - **Carlet** — INSTRUCCIÓN DEL DIRECTOR GENERAL DEL LABORA SELECCIÓN PERSONAL PROGRAMAS MIXTOS DE EMPLEO-FORMACIÓN. 1626/2026 Subvencions Sol·licitades a Una altra Administració Anuncis INSTRUCCIÓN DEL DIRECTOR GENERAL DEL LABORA SELECCIÓN PERSONAL PROGRAMAS MIXTOS DE EMPLEO-FORMACIÓN (TALLERES Y ESCUELAS TALLER) 23/11/2026
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://carlet.sedelectronica.es/preview-document/b52f85bd-7195-4935-a4c4-df264e8477ad)
@@ -101,6 +95,10 @@
 - **Llíria** — 2026-11-23 PROCÉS SELECCIÓ PERSONAL PROGRAMA FORMACIÓ "TALENT JOVE: LLIRIA AVANÇA" PLAÇ: DEL 24 AL 26 DE NOVEMBRE 2026
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://sede.lliria.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS_TABLON)
+
+- **Manises** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://manises.sedipualba.es/tablondeanuncios/documento.aspx?id=133156&modo=guardar)
 
 - **Massamagrell** — Anexos Auxiliar Advo Taller de Empleo 4429/2025 Subvenciones Solicitadas a Otra Administración Ocupació pública Apertura de plazo de presentación de documentación de candidatos para la selección de UN AUXILIAR ADMINISTRATIVO/A del programa TALLER DE EMPLEO MOLÍ DE BAIX XIV - Expte: FOTAE/2025/15/46 19/11/2026
   - Plazo: Plazo por confirmar en el anuncio
@@ -113,10 +111,6 @@
 - **Massamagrell** — Anexo I Selección Auxiliar Advo. Taller de Empleo FOTAE/2025/15/46 4429/2025 Subvenciones Solicitadas a Otra Administración Ocupació pública ANEXO I_ SELECCIÓN DE AUXILIAR ADMINISTRATIVO TALLER DE EMPLEO FOTAE/2025/15/46_ SUSTITUCIÓN HASTA FINAL DE PROYECTO 23/11/2026
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://massamagrell.sedelectronica.es/preview-document/53868250-671c-40d9-b376-d33bee9ac70c)
-
-- **Ontinyent** — 28/10/2026 - 30/10/2026 Acta Personal Docente Hosteleria Taller d'Ocupació "Ontinyent Evoluciona"
-  - Plazo: Plazo por confirmar en el anuncio
-  - [Abrir el anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/anuncio.aspx?id=84107)
 
 - **Ontinyent** — Anuncio oficial
   - Plazo: Plazo por confirmar en el anuncio
@@ -142,6 +136,10 @@
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=132971&modo=guardar)
 
+- **Ribera Baixa** — PROCÉS DE SELECCIÓ DE L´EQUIP DIRECTIU I DOCENT DEL TALLER D´OCUPACIÓ LA MANCO ENS FORMA EXP FOTAE-2026-19-46 397/2026 Concessió de Subvencions Empleo Público PROCÉS DE SELECCIÓ EQUIP DIRECTIU I DOCENT-FOTAE/2026/19/46 TALLER D´OCUPACIÓ LA MANCO ENS FORMA 30/11/2026
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://mancomunitatriberabaixa.sedelectronica.es/preview-document/33be764b-6c6b-4b94-928b-2a0c8eb63631)
+
 - **Silla** — Anuncio oficial
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=132709&modo=guardar)
@@ -153,6 +151,10 @@
 - **Silla** — Anuncio oficial
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=132712&modo=guardar)
+
+- **Silla** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=133169&modo=guardar)
 
 - **València** — [PDF] Descarregar edicte
   - Plazo: Plazo por confirmar en el anuncio
