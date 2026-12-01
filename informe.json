@@ -1,8 +1,8 @@
 {
-  "finished": "2026-11-30T15:41:28.413230+00:00",
+  "finished": "2026-12-01T07:01:52.863678+00:00",
   "checked": 838,
-  "actionable_events": 3,
-  "suppressed_events": 165,
+  "actionable_events": 1,
+  "suppressed_events": 25,
   "pending_events": 0,
   "overflow": false,
   "coverage": {
@@ -112,9 +112,9 @@
       "retired_historical": 0
     },
     "Manises": {
-      "status": "lectura_verificada",
+      "status": "parcial",
       "resources": 80,
-      "failures": 0,
+      "failures": 1,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
@@ -254,5 +254,5 @@
   },
   "delivery": "aceptada_por_SMTP_pendiente_confirmar_recepcion",
   "external_watchdog": "pendiente_de_persistir_estado",
-  "internal_reviews": 16
+  "internal_reviews": 13
 }
