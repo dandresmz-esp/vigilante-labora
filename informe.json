@@ -1,8 +1,8 @@
 {
-  "finished": "2026-12-01T07:01:52.863678+00:00",
-  "checked": 838,
-  "actionable_events": 1,
-  "suppressed_events": 25,
+  "finished": "2026-12-03T05:14:59.359522+00:00",
+  "checked": 916,
+  "actionable_events": 68,
+  "suppressed_events": 230,
   "pending_events": 0,
   "overflow": false,
   "coverage": {
@@ -15,7 +15,7 @@
     },
     "Alcàsser": {
       "status": "lectura_verificada",
-      "resources": 28,
+      "resources": 30,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -28,6 +28,13 @@
       "retired_historical": 0
     },
     "Algemesí": {
+      "status": "lectura_verificada",
+      "resources": 1,
+      "failures": 0,
+      "unvalidated_sources": 0,
+      "retired_historical": 0
+    },
+    "Almussafes": {
       "status": "lectura_verificada",
       "resources": 1,
       "failures": 0,
@@ -71,7 +78,7 @@
     },
     "Casinos": {
       "status": "lectura_verificada",
-      "resources": 23,
+      "resources": 44,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -91,9 +98,9 @@
       "retired_historical": 0
     },
     "LABORA": {
-      "status": "lectura_verificada",
-      "resources": 95,
-      "failures": 0,
+      "status": "parcial",
+      "resources": 99,
+      "failures": 36,
       "unvalidated_sources": 0,
       "retired_historical": 10
     },
@@ -112,15 +119,15 @@
       "retired_historical": 0
     },
     "Manises": {
-      "status": "parcial",
-      "resources": 80,
-      "failures": 1,
+      "status": "lectura_verificada",
+      "resources": 89,
+      "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
     "Massamagrell": {
       "status": "lectura_verificada",
-      "resources": 6,
+      "resources": 7,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -134,14 +141,14 @@
     },
     "Oliva": {
       "status": "lectura_verificada",
-      "resources": 35,
+      "resources": 36,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
     "Ontinyent": {
       "status": "lectura_verificada",
-      "resources": 64,
+      "resources": 70,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -153,9 +160,16 @@
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
+    "Picassent": {
+      "status": "lectura_verificada",
+      "resources": 10,
+      "failures": 0,
+      "unvalidated_sources": 0,
+      "retired_historical": 0
+    },
     "Rafelbunyol": {
       "status": "lectura_verificada",
-      "resources": 14,
+      "resources": 15,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -169,7 +183,7 @@
     },
     "Ribera Baixa": {
       "status": "lectura_verificada",
-      "resources": 37,
+      "resources": 38,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -190,7 +204,7 @@
     },
     "Silla": {
       "status": "lectura_verificada",
-      "resources": 48,
+      "resources": 62,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -210,31 +224,17 @@
       "retired_historical": 0
     },
     "València": {
-      "status": "lectura_verificada",
-      "resources": 17,
-      "failures": 0,
+      "status": "parcial",
+      "resources": 22,
+      "failures": 21,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
     "Xativa": {
       "status": "lectura_verificada",
-      "resources": 31,
+      "resources": 33,
       "failures": 0,
       "unvalidated_sources": 0,
-      "retired_historical": 0
-    },
-    "almussafes": {
-      "status": "parcial",
-      "resources": 0,
-      "failures": 0,
-      "unvalidated_sources": 1,
-      "retired_historical": 0
-    },
-    "picassent": {
-      "status": "parcial",
-      "resources": 0,
-      "failures": 0,
-      "unvalidated_sources": 1,
       "retired_historical": 0
     },
     "tavernes de la valldigna": {
@@ -254,5 +254,5 @@
   },
   "delivery": "aceptada_por_SMTP_pendiente_confirmar_recepcion",
   "external_watchdog": "pendiente_de_persistir_estado",
-  "internal_reviews": 13
+  "internal_reviews": 17
 }

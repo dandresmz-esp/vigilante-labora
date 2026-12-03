@@ -1,8 +1,8 @@
 # Plazas de talleres: qué hacer hoy
 
-Última comprobación: 01/12/2026 08:01 (hora peninsular).
+Última comprobación: 03/12/2026 06:14 (hora peninsular).
 
-**Vigilancia incompleta en: Manises, almussafes, picassent, tavernes de la valldigna, xirivella.** Puede haber anuncios aún no detectados.
+**Vigilancia incompleta en: LABORA, València, tavernes de la valldigna, xirivella.** Puede haber anuncios aún no detectados.
 
 **El aviso para presentar la solicitud llega por correo cuando se detecta una convocatoria con plazo abierto.** Comprueba siempre el anuncio oficial antes de enviarla.
 
@@ -92,6 +92,22 @@ No hay convocatorias con plazo abierto confirmado en las fuentes vigiladas.
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://carlet.sedelectronica.es/preview-document/b52f85bd-7195-4935-a4c4-df264e8477ad)
 
+- **Casinos** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://casinos.sede.dival.es/tablondeanuncios/documento.aspx?id=133455&modo=guardar)
+
+- **Casinos** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://casinos.sede.dival.es/tablondeanuncios/documento.aspx?id=133438&modo=guardar)
+
+- **Casinos** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://casinos.sede.dival.es/tablondeanuncios/documento.aspx?id=133433&modo=guardar)
+
+- **Casinos** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://casinos.sede.dival.es/tablondeanuncios/documento.aspx?id=133399&modo=guardar)
+
 - **Llíria** — 2026-11-23 PROCÉS SELECCIÓ PERSONAL PROGRAMA FORMACIÓ "TALENT JOVE: LLIRIA AVANÇA" PLAÇ: DEL 24 AL 26 DE NOVEMBRE 2026
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://sede.lliria.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS_TABLON)
@@ -99,6 +115,22 @@ No hay convocatorias con plazo abierto confirmado en las fuentes vigiladas.
 - **Manises** — Anuncio oficial
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://manises.sedipualba.es/tablondeanuncios/documento.aspx?id=133156&modo=guardar)
+
+- **Manises** — 01/12/2026 - 10/12/2026 CONVOCATORIA SELECCIÓN PERSONAL DE DIRECCIÓN CON COMPETENCIA DOCENTE TALENTO JOVEN DANA 2026
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://manises.sedipualba.es/tablondeanuncios/anuncio.aspx?id=85446)
+
+- **Manises** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://manises.sedipualba.es/tablondeanuncios/documento.aspx?id=133299&modo=guardar)
+
+- **Manises** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://manises.sedipualba.es/tablondeanuncios/documento.aspx?id=133300&modo=guardar)
+
+- **Manises** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://manises.sedipualba.es/tablondeanuncios/documento.aspx?id=133292&modo=guardar)
 
 - **Massamagrell** — Anexos Auxiliar Advo Taller de Empleo 4429/2025 Subvenciones Solicitadas a Otra Administración Ocupació pública Apertura de plazo de presentación de documentación de candidatos para la selección de UN AUXILIAR ADMINISTRATIVO/A del programa TALLER DE EMPLEO MOLÍ DE BAIX XIV - Expte: FOTAE/2025/15/46 19/11/2026
   - Plazo: Plazo por confirmar en el anuncio
@@ -136,6 +168,10 @@ No hay convocatorias con plazo abierto confirmado en las fuentes vigiladas.
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=132971&modo=guardar)
 
+- **Ontinyent** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=133277&modo=guardar)
+
 - **Ribera Baixa** — PROCÉS DE SELECCIÓ DE L´EQUIP DIRECTIU I DOCENT DEL TALLER D´OCUPACIÓ LA MANCO ENS FORMA EXP FOTAE-2026-19-46 397/2026 Concessió de Subvencions Empleo Público PROCÉS DE SELECCIÓ EQUIP DIRECTIU I DOCENT-FOTAE/2026/19/46 TALLER D´OCUPACIÓ LA MANCO ENS FORMA 30/11/2026
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://mancomunitatriberabaixa.sedelectronica.es/preview-document/33be764b-6c6b-4b94-928b-2a0c8eb63631)
@@ -155,6 +191,14 @@ No hay convocatorias con plazo abierto confirmado en las fuentes vigiladas.
 - **Silla** — Anuncio oficial
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=133169&modo=guardar)
+
+- **Silla** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=133371&modo=guardar)
+
+- **Silla** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=133301&modo=guardar)
 
 - **València** — [PDF] Descarregar edicte
   - Plazo: Plazo por confirmar en el anuncio
