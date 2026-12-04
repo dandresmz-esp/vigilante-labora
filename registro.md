@@ -1,8 +1,8 @@
 # Plazas de talleres: qué hacer hoy
 
-Última comprobación: 04/12/2026 07:14 (hora peninsular).
+Última comprobación: 04/12/2026 14:49 (hora peninsular).
 
-**Vigilancia incompleta en: Almussafes, LABORA, tavernes de la valldigna, xirivella.** Puede haber anuncios aún no detectados.
+**Vigilancia incompleta en: LABORA.** Puede haber anuncios aún no detectados.
 
 **El aviso para presentar la solicitud llega por correo cuando se detecta una convocatoria con plazo abierto.** Comprueba siempre el anuncio oficial antes de enviarla.
 

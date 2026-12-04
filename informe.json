@@ -1,8 +1,8 @@
 {
-  "finished": "2026-12-04T06:14:49.080328+00:00",
-  "checked": 920,
-  "actionable_events": 10,
-  "suppressed_events": 180,
+  "finished": "2026-12-04T13:49:00.601879+00:00",
+  "checked": 930,
+  "actionable_events": 0,
+  "suppressed_events": 143,
   "pending_events": 0,
   "overflow": false,
   "coverage": {
@@ -15,14 +15,14 @@
     },
     "Alcàsser": {
       "status": "lectura_verificada",
-      "resources": 30,
+      "resources": 31,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
     "Alfafar": {
       "status": "lectura_verificada",
-      "resources": 46,
+      "resources": 47,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -35,9 +35,9 @@
       "retired_historical": 0
     },
     "Almussafes": {
-      "status": "parcial",
+      "status": "lectura_verificada",
       "resources": 1,
-      "failures": 1,
+      "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
@@ -216,6 +216,13 @@
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
+    "Tavernes de la Valldigna": {
+      "status": "lectura_verificada",
+      "resources": 1,
+      "failures": 0,
+      "unvalidated_sources": 0,
+      "retired_historical": 0
+    },
     "Utiel": {
       "status": "lectura_verificada",
       "resources": 21,
@@ -237,22 +244,15 @@
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
-    "tavernes de la valldigna": {
-      "status": "parcial",
-      "resources": 0,
+    "Xirivella": {
+      "status": "lectura_verificada",
+      "resources": 7,
       "failures": 0,
-      "unvalidated_sources": 1,
-      "retired_historical": 0
-    },
-    "xirivella": {
-      "status": "parcial",
-      "resources": 0,
-      "failures": 0,
-      "unvalidated_sources": 1,
+      "unvalidated_sources": 0,
       "retired_historical": 0
     }
   },
-  "delivery": "aceptada_por_SMTP_pendiente_confirmar_recepcion",
-  "external_watchdog": "pendiente_de_persistir_estado",
+  "delivery": "no_solicitada",
+  "external_watchdog": "no_configurado",
   "internal_reviews": 17
 }
