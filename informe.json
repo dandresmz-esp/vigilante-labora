@@ -1,14 +1,14 @@
 {
-  "finished": "2026-12-03T05:14:59.359522+00:00",
-  "checked": 916,
-  "actionable_events": 68,
-  "suppressed_events": 230,
+  "finished": "2026-12-04T06:14:49.080328+00:00",
+  "checked": 920,
+  "actionable_events": 10,
+  "suppressed_events": 180,
   "pending_events": 0,
   "overflow": false,
   "coverage": {
     "Alaquas": {
       "status": "lectura_verificada",
-      "resources": 27,
+      "resources": 33,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -22,7 +22,7 @@
     },
     "Alfafar": {
       "status": "lectura_verificada",
-      "resources": 45,
+      "resources": 46,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -35,9 +35,9 @@
       "retired_historical": 0
     },
     "Almussafes": {
-      "status": "lectura_verificada",
+      "status": "parcial",
       "resources": 1,
-      "failures": 0,
+      "failures": 1,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
@@ -64,7 +64,7 @@
     },
     "Bétera": {
       "status": "lectura_verificada",
-      "resources": 40,
+      "resources": 41,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -100,9 +100,9 @@
     "LABORA": {
       "status": "parcial",
       "resources": 99,
-      "failures": 36,
+      "failures": 11,
       "unvalidated_sources": 0,
-      "retired_historical": 10
+      "retired_historical": 35
     },
     "La Font de la Figuera": {
       "status": "lectura_verificada",
@@ -141,14 +141,14 @@
     },
     "Oliva": {
       "status": "lectura_verificada",
-      "resources": 36,
+      "resources": 37,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
     "Ontinyent": {
       "status": "lectura_verificada",
-      "resources": 70,
+      "resources": 73,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -162,7 +162,7 @@
     },
     "Picassent": {
       "status": "lectura_verificada",
-      "resources": 10,
+      "resources": 13,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -176,14 +176,14 @@
     },
     "Riba-roja de Túria": {
       "status": "lectura_verificada",
-      "resources": 5,
+      "resources": 6,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
     "Ribera Baixa": {
       "status": "lectura_verificada",
-      "resources": 38,
+      "resources": 39,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -197,7 +197,7 @@
     },
     "Sedaví": {
       "status": "lectura_verificada",
-      "resources": 2,
+      "resources": 9,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -224,9 +224,9 @@
       "retired_historical": 0
     },
     "València": {
-      "status": "parcial",
-      "resources": 22,
-      "failures": 21,
+      "status": "lectura_verificada",
+      "resources": 27,
+      "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },

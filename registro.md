@@ -1,14 +1,16 @@
 # Plazas de talleres: qué hacer hoy
 
-Última comprobación: 03/12/2026 06:14 (hora peninsular).
+Última comprobación: 04/12/2026 07:14 (hora peninsular).
 
-**Vigilancia incompleta en: LABORA, València, tavernes de la valldigna, xirivella.** Puede haber anuncios aún no detectados.
+**Vigilancia incompleta en: Almussafes, LABORA, tavernes de la valldigna, xirivella.** Puede haber anuncios aún no detectados.
 
 **El aviso para presentar la solicitud llega por correo cuando se detecta una convocatoria con plazo abierto.** Comprueba siempre el anuncio oficial antes de enviarla.
 
 ## Plazo abierto: presenta la solicitud
 
-No hay convocatorias con plazo abierto confirmado en las fuentes vigiladas.
+- **Sedaví** — Anuncio oficial
+  - Plazo: 2026-12-03 a 2026-12-07; 2026-12-03 a 2026-12-07
+  - [Abrir el anuncio oficial](https://sedavi.sede.dival.es/tablondeanuncios/documento.aspx?id=133510&modo=guardar)
 
 ## Revisar hoy: plazo sin confirmar
 
@@ -146,10 +148,6 @@ No hay convocatorias con plazo abierto confirmado en las fuentes vigiladas.
 
 - **Ontinyent** — Anuncio oficial
   - Plazo: Plazo por confirmar en el anuncio
-  - [Abrir el anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=131258&modo=guardar)
-
-- **Ontinyent** — Anuncio oficial
-  - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=131751&modo=guardar)
 
 - **Ontinyent** — Anuncio oficial
@@ -172,9 +170,25 @@ No hay convocatorias con plazo abierto confirmado en las fuentes vigiladas.
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=133277&modo=guardar)
 
+- **Ontinyent** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=133550&modo=guardar)
+
 - **Ribera Baixa** — PROCÉS DE SELECCIÓ DE L´EQUIP DIRECTIU I DOCENT DEL TALLER D´OCUPACIÓ LA MANCO ENS FORMA EXP FOTAE-2026-19-46 397/2026 Concessió de Subvencions Empleo Público PROCÉS DE SELECCIÓ EQUIP DIRECTIU I DOCENT-FOTAE/2026/19/46 TALLER D´OCUPACIÓ LA MANCO ENS FORMA 30/11/2026
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://mancomunitatriberabaixa.sedelectronica.es/preview-document/33be764b-6c6b-4b94-928b-2a0c8eb63631)
+
+- **Sedaví** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://sedavi.sede.dival.es/tablondeanuncios/documento.aspx?id=133512&modo=guardar)
+
+- **Sedaví** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://sedavi.sede.dival.es/tablondeanuncios/documento.aspx?id=133513&modo=guardar)
+
+- **Sedaví** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://sedavi.sede.dival.es/tablondeanuncios/documento.aspx?id=133515&modo=guardar)
 
 - **Silla** — Anuncio oficial
   - Plazo: Plazo por confirmar en el anuncio
@@ -227,6 +241,22 @@ No hay convocatorias con plazo abierto confirmado en las fuentes vigiladas.
 - **València** — [PDF] Descarregar edicte
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://sede.valencia.es/sede/edictos/download/7a6707bef9fa942be428ba17dbe202805f6632d7de4530f4850b54fd4a2d25b8)
+
+- **València** — [PDF] Descarregar edicte
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://sede.valencia.es/sede/edictos/download/979f274537b9852195bb8b54ee5b252a417d438c333ed66e4a27be775c693527)
+
+- **València** — [PDF] Descarregar edicte
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://sede.valencia.es/sede/edictos/download/3878736dcf76bbf602d1cbead89faeb5da87e5521d3b955475d39a825e4bed2f)
+
+- **València** — [PDF] Descarregar edicte
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://sede.valencia.es/sede/edictos/download/66578b06b2fd226737feb84bf6d824173400276dc43cf3a5b2a66afdcc861919)
+
+- **València** — [PDF] Descarregar edicte
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://sede.valencia.es/sede/edictos/download/30d7a56e7420789a7390ae0991b6089075b755077915c3bef251baa1e96420e4)
 
 ## Próximas aperturas conocidas
 
