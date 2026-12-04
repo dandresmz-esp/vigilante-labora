@@ -1,6 +1,6 @@
 # Plazas de talleres: qué hacer hoy
 
-Última comprobación: 04/12/2026 14:49 (hora peninsular).
+Última comprobación: 04/12/2026 16:03 (hora peninsular).
 
 **Vigilancia incompleta en: LABORA.** Puede haber anuncios aún no detectados.
 
