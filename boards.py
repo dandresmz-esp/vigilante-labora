@@ -2,6 +2,8 @@
 import re
 import html
 import json
+import time
+from urllib.error import HTTPError, URLError
 from html.parser import HTMLParser
 from urllib.parse import urlencode,urljoin
 from urllib.request import build_opener,HTTPCookieProcessor,Request
@@ -43,7 +45,29 @@ class Form(HTMLParser):
  def handle_endtag(self,t):
   if t=='select':self.select=None
 
+class IncompleteAspNetListing(ValueError):
+ """The public board returned an empty or repeated pagination snapshot."""
+
+
 def collect(resource):
+ # Sedipualba projects use ASP.NET session-bound pagination. Retry the
+ # entire traversal with a fresh cookie jar, never merge partial snapshots.
+ from urllib.parse import urlsplit
+ host = urlsplit(resource['url']).hostname or ''
+ if host != 'sede.xirivella.es' and not host.endswith(('.sede.dival.es', '.sedipualba.es')):
+  return _collect_once(resource)
+ try:
+  return _collect_once(resource)
+ except HTTPError as exc:
+  if exc.code not in (429, 500, 502, 503, 504):
+   raise
+ except (IncompleteAspNetListing, TimeoutError, URLError):
+  pass
+ time.sleep(2)
+ return _collect_once(resource)
+
+
+def _collect_once(resource):
  from monitor import Page,fold,listing_publication_date
  from datetime import datetime
  from zoneinfo import ZoneInfo
@@ -144,9 +168,9 @@ def collect(resource):
   parts=[];ids=set();signatures=set()
   for source in pages:
    page_ids=set(re.findall(r'anuncio\.aspx\?id=(\d+)',source))
-   if not page_ids:raise ValueError(f'{entity}: listado vacío o ilegible; requiere comprobación')
+   if not page_ids:raise IncompleteAspNetListing(f'{entity}: listado vacío o ilegible; requiere comprobación')
    signature=tuple(sorted(page_ids))
-   if signature in signatures:raise ValueError(f'{entity}: la paginación devuelve anuncios repetidos')
+   if signature in signatures:raise IncompleteAspNetListing(f'{entity}: la paginación devuelve anuncios repetidos')
    signatures.add(signature);ids.update(page_ids)
    # All announcement titles/dates are compared, regardless of applicant profile.
    for row in re.findall(r'<tr\b.*?</tr>',source,re.S|re.I):

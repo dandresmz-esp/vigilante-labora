@@ -102,6 +102,8 @@
     ,{"entity":"València","url":"https://sede.valencia.es/sede/edictos/index/materia/AE","kind":"board"}
     ,{"entity":"Riba-roja de Túria","url":"https://oficinavirtual.ribarroja.es/PortalCiudadania/tablonEdictos.do?formAction=btTablonEdictos","kind":"board"}
     ,{"entity":"Llíria","url":"https://sede.lliria.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS_TABLON","kind":"board"}
+    ,{"entity":"Tavernes de la Valldigna","url":"https://tavernesdevalldigna.sede.dival.es/tablondeanuncios/","kind":"board"}
+    ,{"entity":"Xirivella","url":"https://sede.xirivella.es/tablondeanuncios/","kind":"board"}
   ],
   "coverage_gaps": []
 }

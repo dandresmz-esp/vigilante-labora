@@ -45,8 +45,19 @@ class Pagination(unittest.TestCase):
   self.assertEqual(len(children),2)
   self.assertIn(b'__EVENTTARGET=',opener.requests[1].data)
  def test_silla_empty_page_fails(self):
-  with patch.object(boards,'build_opener',return_value=Opener(['Página 1 de 1'])), self.assertRaisesRegex(ValueError,'vacío'):
+  with patch.object(boards,'build_opener',side_effect=[Opener(['Página 1 de 1']),Opener(['Página 1 de 1'])]) as build, patch.object(boards.time,'sleep'), self.assertRaisesRegex(ValueError,'vacío'):
    boards.collect({'entity':'Silla','url':'https://silla.sede.dival.es/tablondeanuncios/'})
+  self.assertEqual(build.call_count,2)
+ def test_almussafes_restarts_from_first_page_after_unreadable_pagination(self):
+  page1='Página 1 de 2<select name="ctl00$ctl00$cphM$cph$ddlPaginaAnuncios"><option value="0">1</option></select>'
+  initial=Opener([page1+'<tr><a href="anuncio.aspx?id=1">Taller</a></tr>', '<html>Temporal</html>'])
+  recovered=Opener([page1+'<tr><a href="anuncio.aspx?id=7">Taller</a></tr>', '<tr><a href="anuncio.aspx?id=8">Docente</a></tr>'])
+  with patch.object(boards,'build_opener',side_effect=[initial,recovered]), patch.object(boards.time,'sleep'):
+   _,children,evidence=boards.collect({'entity':'Almussafes','url':'https://almussafes.sede.dival.es/tablondeanuncios/'})
+  self.assertEqual(evidence['pages'],2)
+  self.assertEqual(evidence['announcements'],2)
+  self.assertIsNone(recovered.requests[0].data)
+  self.assertEqual([x['url'].rsplit('=',1)[1] for x in children],['7','8'])
  def test_dival_board_preserves_entity(self):
   page='Página 1 de 1<tr><a href="anuncio.aspx?id=7">Selección docente Taller de Empleo</a></tr>'
   with patch.object(boards,'build_opener',return_value=Opener([page])):
