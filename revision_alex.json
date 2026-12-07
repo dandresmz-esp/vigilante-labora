@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T15:03:36.705241+00:00",
+  "checked_at": "2026-12-07T15:38:31.448803+00:00",
   "items": [
     {
       "entity": "LABORA",
@@ -737,7 +737,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-11-05T12:31:41.193314+00:00",
-      "last_checked": "2026-12-04T15:03:36.705241+00:00",
+      "last_checked": "2026-12-07T15:38:31.448803+00:00",
       "version": "e1467b3e5a1791113cc6c453e3efb4c4ad0bf47f334d347ef06b000a6c01e588",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
@@ -932,7 +932,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-11-05T12:31:41.193314+00:00",
-      "last_checked": "2026-12-04T15:03:36.705241+00:00",
+      "last_checked": "2026-12-07T15:38:31.448803+00:00",
       "version": "659786b9468b2809f002f59ac735d37b2dc57f8586d64b61d37dd84c88fba372",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
@@ -1746,7 +1746,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-12-03T05:14:59.359522+00:00",
-      "last_checked": "2026-12-04T15:03:36.705241+00:00",
+      "last_checked": "2026-12-07T15:38:31.448803+00:00",
       "version": "f05e57fb1ae78575a11433d6d6b732088a0aebc316d7f236f55eeaf69640f68c",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
@@ -1900,7 +1900,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-12-03T05:14:59.359522+00:00",
-      "last_checked": "2026-12-04T15:03:36.705241+00:00",
+      "last_checked": "2026-12-07T15:38:31.448803+00:00",
       "version": "90de853fcc1444cb434f097e9336c006c5ee267d2836a9483b2b959e421ac2e5",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
@@ -1912,34 +1912,534 @@
     {
       "entity": "LABORA",
       "kind": "pdf",
-      "url": "https://labora.gva.es/documents/d/labora/fechas-presen-documen-talento-joven-garantia-juvenil-2026-19-pdf",
+      "url": "https://labora.gva.es/documents/d/labora/fechas-presen-documen-fotae-2025-99-pdf",
       "label": "calendario de presentación de documentación",
       "excerpt": "",
       "details": {
         "codes": [
-          "ADGD0308",
           "ADGG0208",
           "ADGG0408",
           "ADGG0508",
           "AGAO0108",
           "AGAO0208",
+          "AGAR0108",
+          "AGAR0208",
+          "AGAR0309",
+          "ECOB0109",
+          "EOCB0108",
           "EOCB0109",
+          "EOCB0208",
           "EOCB0209",
+          "EOCB0310",
           "EOCB0311",
-          "SSCB0110",
-          "SSCB0209",
-          "SSCB0211"
+          "HOTI0108",
+          "IFCD0110",
+          "IFCD0210",
+          "SEAG0108",
+          "SEAG0110",
+          "SEAG0209",
+          "SSCS0108"
         ],
         "deadlines": [
           {
-            "start": "2026-10-19",
-            "end": "2026-10-21",
-            "evidence": "del 19/10/2026 al 21/10/2026"
+            "start": "2025-12-15",
+            "end": "2025-12-17",
+            "evidence": "del 15/12/2025 al 17/12/2025"
           },
           {
-            "start": "2026-10-21",
-            "end": "2026-10-27",
-            "evidence": "del 21/10/2026 al 27/10/2026"
+            "start": "2025-12-19",
+            "end": "2025-12-23",
+            "evidence": "del 19/12/2025 al 23/12/2025"
+          },
+          {
+            "start": "2025-12-17",
+            "end": "2025-12-23",
+            "evidence": "del 17/12/2025 al 23/12/2025"
+          },
+          {
+            "start": "2025-12-17",
+            "end": "2025-12-23",
+            "evidence": "del 17/12/2025 al 23/12/2025"
+          },
+          {
+            "start": "2025-12-17",
+            "end": "2025-12-19",
+            "evidence": "del 17/12/2025 al 19/12/2025"
+          },
+          {
+            "start": "2025-12-17",
+            "end": "2025-12-19",
+            "evidence": "del 17/12/2025 al 19/12/2025"
+          },
+          {
+            "start": "2025-12-17",
+            "end": "2025-12-19",
+            "evidence": "del 17/12/2025 al 19/12/2025"
+          },
+          {
+            "start": "2025-12-17",
+            "end": "2025-12-19",
+            "evidence": "del 17/12/2025 al 19/12/2025"
+          },
+          {
+            "start": "2025-12-17",
+            "end": "2025-12-19",
+            "evidence": "del 17/12/2025 al 19/12/2025"
+          },
+          {
+            "start": "2025-12-17",
+            "end": "2025-12-19",
+            "evidence": "del 17/12/2025 al 19/12/2025"
+          },
+          {
+            "start": "2025-12-17",
+            "end": "2025-12-19",
+            "evidence": "del 17/12/2025 al 19/12/2025"
+          },
+          {
+            "start": "2025-12-18",
+            "end": "2025-12-22",
+            "evidence": "del 18/12/2025 al 22/12/2025"
+          },
+          {
+            "start": "2025-12-18",
+            "end": "2025-12-22",
+            "evidence": "del 18/12/2025 al 22/12/2025"
+          },
+          {
+            "start": "2025-12-19",
+            "end": "2025-12-23",
+            "evidence": "del 19/12/2025 al 23/12/2025"
+          },
+          {
+            "start": "2025-12-19",
+            "end": "2025-12-23",
+            "evidence": "del 19/12/2025 al 23/12/2025"
+          },
+          {
+            "start": "2025-12-19",
+            "end": "2025-12-23",
+            "evidence": "del 19/12/2025 al 23/12/2025"
+          },
+          {
+            "start": "2025-12-19",
+            "end": "2025-12-23",
+            "evidence": "del 19/12/2025 al 23/12/2025"
+          },
+          {
+            "start": "2025-12-17",
+            "end": "2025-12-23",
+            "evidence": "del 17/12/2025 al 23/12/2025"
+          },
+          {
+            "start": "2025-12-22",
+            "end": "2025-12-26",
+            "evidence": "del 22/12/2025 al 26/12/2025"
+          },
+          {
+            "start": "2025-12-22",
+            "end": "2026-01-05",
+            "evidence": "del 22/12/2025 al 05/01/2026"
+          },
+          {
+            "start": "2025-12-23",
+            "end": "2025-12-29",
+            "evidence": "del 23/12/2025 al 29/12/2025"
+          },
+          {
+            "start": "2025-12-23",
+            "end": "2025-12-30",
+            "evidence": "del 23/12/2025 al 30/12/2025"
+          },
+          {
+            "start": "2025-12-23",
+            "end": "2025-12-30",
+            "evidence": "del 23/12/2025 al 30/12/2025"
+          },
+          {
+            "start": "2025-12-24",
+            "end": "2025-12-30",
+            "evidence": "del 24/12/2025 al 30/12/2025"
+          },
+          {
+            "start": "2025-12-26",
+            "end": "2025-12-30",
+            "evidence": "del 26/12/2025 al 30/12/2025"
+          },
+          {
+            "start": "2025-12-26",
+            "end": "2025-12-30",
+            "evidence": "del 26/12/2025 al 30/12/2025"
+          },
+          {
+            "start": "2025-12-26",
+            "end": "2025-12-30",
+            "evidence": "del 26/12/2025 al 30/12/2025"
+          },
+          {
+            "start": "2025-12-26",
+            "end": "2026-01-08",
+            "evidence": "del 26/12/2025 al 08/01/2026"
+          },
+          {
+            "start": "2025-12-29",
+            "end": "2026-01-02",
+            "evidence": "del 29/12/2025 al 02/01/2026"
+          },
+          {
+            "start": "2025-12-29",
+            "end": "2026-01-07",
+            "evidence": "del 29/12/2025 al 07/01/2026"
+          },
+          {
+            "start": "2025-12-30",
+            "end": "2026-01-05",
+            "evidence": "del 30/12/2025 al 05/01/2026"
+          },
+          {
+            "start": "2025-12-30",
+            "end": "2026-01-05",
+            "evidence": "del 30/12/2025 al 05/1/2026"
+          },
+          {
+            "start": "2026-01-07",
+            "end": "2026-01-09",
+            "evidence": "del 07/01/2026 al 09/01/2026"
+          },
+          {
+            "start": "2026-01-07",
+            "end": "2026-01-09",
+            "evidence": "del 07/01/2026 al 09/01/2026"
+          },
+          {
+            "start": "2026-01-07",
+            "end": "2026-01-09",
+            "evidence": "del 07/01/2026 al 09/01/2026"
+          },
+          {
+            "start": "2026-01-07",
+            "end": "2026-01-09",
+            "evidence": "del 07/01/2026 al 09/01/2026"
+          },
+          {
+            "start": "2026-01-07",
+            "end": "2026-01-09",
+            "evidence": "del 07/01/2026 al 09/01/2026"
+          },
+          {
+            "start": "2026-01-08",
+            "end": "2026-01-12",
+            "evidence": "del 08/01/2026 al 12/01/2026"
+          },
+          {
+            "start": "2026-01-08",
+            "end": "2026-01-12",
+            "evidence": "del 08/01/2026 al 12/01/2026"
+          },
+          {
+            "start": "2026-01-08",
+            "end": "2026-01-12",
+            "evidence": "del 08/01/2026 al 12/01/2026"
+          },
+          {
+            "start": "2026-01-08",
+            "end": "2026-01-12",
+            "evidence": "del 08/01/2026 al 12/01/2026"
+          },
+          {
+            "start": "2026-01-09",
+            "end": "2026-01-13",
+            "evidence": "del 09/01/2026 al 13/01/2026"
+          },
+          {
+            "start": "2026-01-09",
+            "end": "2026-01-15",
+            "evidence": "del 09/01/2026 al 15/01/2026"
+          },
+          {
+            "start": "2026-01-12",
+            "end": "2026-01-14",
+            "evidence": "del 12/01/2026 al 14/01/2026"
+          },
+          {
+            "start": "2026-01-12",
+            "end": "2026-01-14",
+            "evidence": "del 12/01/2026 al 14/01/2026"
+          },
+          {
+            "start": "2026-01-12",
+            "end": "2026-01-16",
+            "evidence": "del 12/01/2026 al 16/01/2026"
+          },
+          {
+            "start": "2026-01-12",
+            "end": "2026-01-16",
+            "evidence": "del 12/01/2026 al 16/01/2026"
+          },
+          {
+            "start": "2026-01-12",
+            "end": "2026-01-16",
+            "evidence": "del 12/01/2026 al 16/1/2026"
+          },
+          {
+            "start": "2026-01-13",
+            "end": "2026-01-15",
+            "evidence": "del 13/01/2026 al 15/01/2026"
+          },
+          {
+            "start": "2026-01-13",
+            "end": "2026-01-15",
+            "evidence": "del 13/01/2026 al 15/01/2026"
+          },
+          {
+            "start": "2026-01-13",
+            "end": "2026-01-15",
+            "evidence": "del 13/01/2026 al 15/01/2026"
+          },
+          {
+            "start": "2026-01-13",
+            "end": "2026-01-16",
+            "evidence": "del 13/01/2026 al 16/01/2026"
+          },
+          {
+            "start": "2026-01-14",
+            "end": "2026-01-16",
+            "evidence": "del 14/01/2026 al 16/01/2026"
+          },
+          {
+            "start": "2026-01-14",
+            "end": "2026-01-16",
+            "evidence": "del 14/01/2026 al 16/01/2026"
+          },
+          {
+            "start": "2026-01-16",
+            "end": "2026-01-20",
+            "evidence": "del 16/01/2026 al 20/01/2026"
+          },
+          {
+            "start": "2026-01-19",
+            "end": "2026-01-21",
+            "evidence": "del 19/01/2026 al 21/01/2026"
+          },
+          {
+            "start": "2026-01-19",
+            "end": "2026-01-23",
+            "evidence": "del 19/01/2026 al 23/01/2026"
+          },
+          {
+            "start": "2026-01-21",
+            "end": "2026-01-23",
+            "evidence": "del 21/01/2026 al 23/01/2026"
+          },
+          {
+            "start": "2026-01-21",
+            "end": "2026-01-27",
+            "evidence": "del 21/01/2026 al 27/01/2026"
+          },
+          {
+            "start": "2026-01-22",
+            "end": "2026-01-26",
+            "evidence": "del 22/01/2026 al 26/01/2026"
+          },
+          {
+            "start": "2026-01-22",
+            "end": "2026-01-27",
+            "evidence": "del 22/01/2026 al 27/01/2026"
+          },
+          {
+            "start": "2026-01-29",
+            "end": "2026-02-02",
+            "evidence": "del 29/01/2026 al 02/02/2026"
+          },
+          {
+            "start": "2026-01-29",
+            "end": "2026-02-02",
+            "evidence": "del 29/01/2026 al 02/02/2026"
+          },
+          {
+            "start": "2026-02-02",
+            "end": "2026-02-04",
+            "evidence": "del 02/02/2026 al 04/02/2026"
+          },
+          {
+            "start": "2026-02-03",
+            "end": "2026-02-05",
+            "evidence": "del 03/02/2026 al 05/02/2026"
+          },
+          {
+            "start": "2026-02-04",
+            "end": "2026-02-06",
+            "evidence": "del 04/02/2026 al 06/02/2026"
+          },
+          {
+            "start": "2026-02-12",
+            "end": "2026-02-16",
+            "evidence": "del 12/02/2026 al 16/02/2026"
+          },
+          {
+            "start": "2026-02-17",
+            "end": "2026-02-19",
+            "evidence": "del 17/02/2026 al 19/02/2026"
+          },
+          {
+            "start": "2026-02-18",
+            "end": "2026-02-20",
+            "evidence": "del 18/02/2026 al 20/02/2026"
+          },
+          {
+            "start": "2026-02-20",
+            "end": "2026-02-25",
+            "evidence": "del 20/02/2026 al 25/02/2026"
+          },
+          {
+            "start": "2026-03-04",
+            "end": "2026-03-06",
+            "evidence": "del 04/03/2026 al 06/03/2026"
+          },
+          {
+            "start": "2026-03-05",
+            "end": "2026-03-09",
+            "evidence": "del 05/03/2026 al 09/03/2026"
+          },
+          {
+            "start": "2026-03-05",
+            "end": "2026-03-09",
+            "evidence": "del 05/03/2026 al 09/03/2026"
+          },
+          {
+            "start": "2026-03-12",
+            "end": "2026-03-16",
+            "evidence": "del 12/3/2026 al 16/3/2026"
+          },
+          {
+            "start": "2026-03-13",
+            "end": "2026-03-17",
+            "evidence": "del 13/03/2026 al 17/03/2026"
+          },
+          {
+            "start": "2026-03-14",
+            "end": "2026-03-23",
+            "evidence": "del 14/03/2026 al 23/03/2026"
+          },
+          {
+            "start": "2026-03-16",
+            "end": "2026-03-23",
+            "evidence": "del 16/03/2026 al 23/03/2026"
+          },
+          {
+            "start": "2026-03-25",
+            "end": "2026-03-27",
+            "evidence": "del 25/03/2026 al 27/03/2026"
+          },
+          {
+            "start": "2026-03-27",
+            "end": "2026-03-31",
+            "evidence": "del 27/03/2026 al 31/03/2026"
+          },
+          {
+            "start": "2026-03-30",
+            "end": "2026-04-01",
+            "evidence": "del 30/03/2026 al 01/04/2026"
+          },
+          {
+            "start": "2026-04-07",
+            "end": "2026-04-09",
+            "evidence": "del 07/04/2026 al 09/04/2026"
+          },
+          {
+            "start": "2026-04-02",
+            "end": "2026-04-10",
+            "evidence": "del 02/04/2026 al 10/04/2026"
+          },
+          {
+            "start": "2026-04-08",
+            "end": "2026-04-15",
+            "evidence": "del 08/04/2026 al 15/04/2026"
+          },
+          {
+            "start": "2026-04-11",
+            "end": "2026-04-20",
+            "evidence": "del 11/04/2026 al 20/04/2026"
+          },
+          {
+            "start": "2026-04-15",
+            "end": "2026-04-20",
+            "evidence": "del 15/04/2026 al 20/04/2026"
+          },
+          {
+            "start": "2026-04-16",
+            "end": "2026-04-20",
+            "evidence": "del 16/04/2026 al 20/04/2026"
+          },
+          {
+            "start": "2026-04-16",
+            "end": "2026-04-20",
+            "evidence": "del 16/04/2026 al 20/04/2026"
+          },
+          {
+            "start": "2026-04-23",
+            "end": "2026-04-27",
+            "evidence": "del 23/04/2026 al 27/04/2026"
+          },
+          {
+            "start": "2026-04-27",
+            "end": "2026-04-29",
+            "evidence": "del 27/04/2026 al 29/04/2026"
+          },
+          {
+            "start": "2026-04-30",
+            "end": "2026-05-05",
+            "evidence": "del 30/04/2026 al 05/05/2026"
+          },
+          {
+            "start": "2026-05-04",
+            "end": "2026-05-06",
+            "evidence": "del 04/05/2026 al 06/05/2026"
+          },
+          {
+            "start": "2026-05-14",
+            "end": "2026-05-18",
+            "evidence": "del 14/05/2026 al 18/05/2026"
+          },
+          {
+            "start": "2026-05-15",
+            "end": "2026-05-19",
+            "evidence": "del 15/05/2026 al 19/05/2026"
+          },
+          {
+            "start": "2026-05-19",
+            "end": "2026-05-22",
+            "evidence": "del 19/05/2026 al 22/05/2026"
+          },
+          {
+            "start": "2026-07-08",
+            "end": "2026-07-14",
+            "evidence": "del 08/07/2026 al 14/07/2026"
+          },
+          {
+            "start": "2026-09-01",
+            "end": "2026-09-03",
+            "evidence": "del 01/09/2026 al 03/09/2026"
+          },
+          {
+            "start": "2026-09-21",
+            "end": "2026-09-23",
+            "evidence": "del 21/09/2026 al 23/09/2026"
+          },
+          {
+            "start": "2026-10-08",
+            "end": "2026-10-15",
+            "evidence": "del 08/10/2026 al 15/10/2026"
+          },
+          {
+            "start": "2026-10-13",
+            "end": "2026-10-15",
+            "evidence": "del 13/10/2026 al 15/10/2026"
+          },
+          {
+            "start": "2026-10-15",
+            "end": "2026-10-19",
+            "evidence": "del 15/10/2026 al 19/10/2026"
           },
           {
             "start": "2026-10-20",
@@ -1947,97 +2447,26 @@
             "evidence": "del 20/10/2026 al 22/10/2026"
           },
           {
-            "start": "2026-10-22",
-            "end": "2026-10-26",
-            "evidence": "del 22/10/2026 al 26/10/2026"
+            "start": "2026-11-23",
+            "end": "2026-11-25",
+            "evidence": "del 23/11/2026 al 25/11/2026"
           },
           {
-            "start": "2026-10-26",
-            "end": "2026-10-30",
-            "evidence": "del 26/10/2026 al 30/10/2026"
+            "start": "2026-11-26",
+            "end": "2026-11-30",
+            "evidence": "del 26/11/2026 al 30/11/2026"
           },
           {
-            "start": "2026-11-24",
-            "end": "2026-11-26",
-            "evidence": "del 24/11/2026 al 26/11/2026"
-          },
-          {
-            "start": "2026-11-24",
-            "end": "2026-11-26",
-            "evidence": "del 24/11/2026 al 26/11/2026"
-          },
-          {
-            "start": "2026-11-25",
-            "end": "2026-11-27",
-            "evidence": "del 25/11/2026 al 27/11/2026"
-          },
-          {
-            "start": "2026-12-01",
-            "end": "2026-12-04",
-            "evidence": "del 01/12/2026 al 04/12/2026"
-          },
-          {
-            "start": "2026-12-02",
-            "end": "2026-12-04",
-            "evidence": "del 02/12/2026 al 04/12/2026"
+            "start": "2026-12-07",
+            "end": "2026-12-11",
+            "evidence": "del 07/12/2026 al 11/12/2026"
           }
         ],
         "relative_deadlines": []
       },
-      "first_seen": "2026-12-03T05:14:59.359522+00:00",
-      "last_checked": "2026-12-04T15:03:36.705241+00:00",
-      "version": "fbc9dd822967756d01c193d2d2b595bb4ebbb0334e5a706f7cdabea330f87380",
-      "state": "pendiente_revision_por_fila",
-      "category": "revision_interna",
-      "message": "Calendario para revision de Alex: comprobar cada fila y su encaje antes de avisar a Daniel.",
-      "active_deadlines": [],
-      "profile_matches": [],
-      "calendar_review": true
-    },
-    {
-      "entity": "LABORA",
-      "kind": "pdf",
-      "url": "https://labora.gva.es/documents/d/labora/fechas-presen-documen-fotaem-2026-4-pdf",
-      "label": "calendario de presentación de documentación",
-      "excerpt": "",
-      "details": {
-        "codes": [
-          "ADGG0208",
-          "ADGG0508",
-          "EOCB0109",
-          "EOCB0110",
-          "SSCI0109",
-          "SSCM0108",
-          "SSCS0108",
-          "SSCS0208"
-        ],
-        "deadlines": [
-          {
-            "start": "2026-12-01",
-            "end": "2026-12-03",
-            "evidence": "del 01/12/2026 al 03/12/2026"
-          },
-          {
-            "start": "2026-12-01",
-            "end": "2026-12-03",
-            "evidence": "del 01/12/2026 al 03/12/2026"
-          },
-          {
-            "start": "2026-12-01",
-            "end": "2026-12-03",
-            "evidence": "del 01/12/2026 al 03/12/2026"
-          },
-          {
-            "start": "2026-12-02",
-            "end": "2026-12-04",
-            "evidence": "del 02/12/2026 al 04/12/2026"
-          }
-        ],
-        "relative_deadlines": []
-      },
-      "first_seen": "2026-12-03T05:14:59.359522+00:00",
-      "last_checked": "2026-12-04T15:03:36.705241+00:00",
-      "version": "07bfa70ef979cbe51a533c25d2ee7986d9d62eb9394089d408d9bf7bbd17ea5e",
+      "first_seen": "2026-12-07T15:38:31.448803+00:00",
+      "last_checked": "2026-12-07T15:38:31.448803+00:00",
+      "version": "b69477fe3f95d776bcaaba54b332f55dc50247b03df4a676810190e070009467",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
       "message": "Calendario para revision de Alex: comprobar cada fila y su encaje antes de avisar a Daniel.",

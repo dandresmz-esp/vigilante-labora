@@ -1,6 +1,6 @@
 # Plazas de talleres: qué hacer hoy
 
-Última comprobación: 04/12/2026 16:03 (hora peninsular).
+Última comprobación: 07/12/2026 16:38 (hora peninsular).
 
 **Vigilancia incompleta en: LABORA.** Puede haber anuncios aún no detectados.
 
@@ -37,6 +37,10 @@
 - **Alzira** — Anuncio oficial
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://www.idea-alzira.com/_files/ugd/bfeeef_807034df88344d74b27b40b50a97ce18.pdf)
+
+- **Alzira** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://www.idea-alzira.com/_files/ugd/bfeeef_0c5dd544709b41559785acf61d1b2498.pdf)
 
 - **Ayora** — Diligencia_Edicto de Alcaldía_plazos 794/2026 Subvenciones Solicitadas a Otra Administración Empleo Público Proceso selección DIRECTOR con capacidad docente y DOCENTE de la especialidad del Certificado de Profesionalidad para FOTAE/2026/50/46 23/11/2026
   - Plazo: Plazo por confirmar en el anuncio

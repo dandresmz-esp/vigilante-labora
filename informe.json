@@ -1,8 +1,8 @@
 {
-  "finished": "2026-12-04T15:03:36.705241+00:00",
-  "checked": 930,
-  "actionable_events": 0,
-  "suppressed_events": 2,
+  "finished": "2026-12-07T15:38:31.448803+00:00",
+  "checked": 934,
+  "actionable_events": 1,
+  "suppressed_events": 142,
   "pending_events": 0,
   "overflow": false,
   "coverage": {
@@ -43,7 +43,7 @@
     },
     "Alzira": {
       "status": "lectura_verificada",
-      "resources": 27,
+      "resources": 29,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -71,7 +71,7 @@
     },
     "Carlet": {
       "status": "lectura_verificada",
-      "resources": 21,
+      "resources": 22,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -99,10 +99,10 @@
     },
     "LABORA": {
       "status": "parcial",
-      "resources": 99,
-      "failures": 11,
+      "resources": 100,
+      "failures": 10,
       "unvalidated_sources": 0,
-      "retired_historical": 35
+      "retired_historical": 36
     },
     "La Font de la Figuera": {
       "status": "lectura_verificada",
@@ -141,7 +141,7 @@
     },
     "Oliva": {
       "status": "lectura_verificada",
-      "resources": 37,
+      "resources": 38,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -252,7 +252,7 @@
       "retired_historical": 0
     }
   },
-  "delivery": "sin_novedades",
+  "delivery": "aceptada_por_SMTP_pendiente_confirmar_recepcion",
   "external_watchdog": "pendiente_de_persistir_estado",
-  "internal_reviews": 17
+  "internal_reviews": 16
 }
