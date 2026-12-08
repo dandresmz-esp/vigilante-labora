@@ -1,6 +1,6 @@
 # Registro de talleres y convocatorias
 
-Actualizado: 07/12/2026 16:38 (hora peninsular). Fuente: documentos oficiales revisados por el vigilante.
+Actualizado: 08/12/2026 06:13 (hora peninsular). Fuente: documentos oficiales revisados por el vigilante.
 
 Proyectos aprobados: **118**. Con especialidades afines al perfil: **87**.
 
@@ -140,7 +140,7 @@ Una convocatoria solo se vincula a un expediente cuando el anuncio indica su có
 | Detectada | Entidad | Anuncio | Expediente vinculado | Plazo de solicitud | Estado | Fuente |
 |---|---|---|---|---|---|---|
 | 2026-12-07 | Alzira | Anuncio oficial | Sin vinculación confirmada | Plazo por confirmar en el anuncio | revisar | [Anuncio oficial](https://www.idea-alzira.com/_files/ugd/bfeeef_0c5dd544709b41559785acf61d1b2498.pdf) |
-| 2026-12-04 | Sedaví | Anuncio oficial | Sin vinculación confirmada | 2026-12-03 a 2026-12-07; 2026-12-03 a 2026-12-07 | accion | [Anuncio oficial](https://sedavi.sede.dival.es/tablondeanuncios/documento.aspx?id=133510&modo=guardar) |
+| 2026-12-04 | Sedaví | Anuncio oficial | Sin vinculación confirmada | 2026-12-03 a 2026-12-07; 2026-12-03 a 2026-12-07 | Plazo finalizado | [Anuncio oficial](https://sedavi.sede.dival.es/tablondeanuncios/documento.aspx?id=133510&modo=guardar) |
 | 2026-12-04 | Sedaví | Anuncio oficial | FOTAE/2026/26/46 | Plazo por confirmar en el anuncio | revisar | [Anuncio oficial](https://sedavi.sede.dival.es/tablondeanuncios/documento.aspx?id=133512&modo=guardar) |
 | 2026-12-04 | Sedaví | Anuncio oficial | FOTAE/2026/26/46 | Plazo por confirmar en el anuncio | revisar | [Anuncio oficial](https://sedavi.sede.dival.es/tablondeanuncios/documento.aspx?id=133513&modo=guardar) |
 | 2026-12-04 | Sedaví | Anuncio oficial | FOTAE/2026/26/46 | Plazo por confirmar en el anuncio | revisar | [Anuncio oficial](https://sedavi.sede.dival.es/tablondeanuncios/documento.aspx?id=133515&modo=guardar) |

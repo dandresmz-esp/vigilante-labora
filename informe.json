@@ -1,8 +1,8 @@
 {
-  "finished": "2026-12-07T15:38:31.448803+00:00",
-  "checked": 934,
-  "actionable_events": 1,
-  "suppressed_events": 142,
+  "finished": "2026-12-08T05:13:39.416528+00:00",
+  "checked": 929,
+  "actionable_events": 20,
+  "suppressed_events": 130,
   "pending_events": 0,
   "overflow": false,
   "coverage": {
@@ -35,9 +35,9 @@
       "retired_historical": 0
     },
     "Almussafes": {
-      "status": "lectura_verificada",
+      "status": "parcial",
       "resources": 1,
-      "failures": 0,
+      "failures": 1,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
@@ -100,9 +100,9 @@
     "LABORA": {
       "status": "parcial",
       "resources": 100,
-      "failures": 10,
+      "failures": 5,
       "unvalidated_sources": 0,
-      "retired_historical": 36
+      "retired_historical": 41
     },
     "La Font de la Figuera": {
       "status": "lectura_verificada",
@@ -231,9 +231,9 @@
       "retired_historical": 0
     },
     "València": {
-      "status": "lectura_verificada",
+      "status": "parcial",
       "resources": 27,
-      "failures": 0,
+      "failures": 19,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },

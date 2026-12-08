@@ -1,16 +1,14 @@
 # Plazas de talleres: qué hacer hoy
 
-Última comprobación: 07/12/2026 16:38 (hora peninsular).
+Última comprobación: 08/12/2026 06:13 (hora peninsular).
 
-**Vigilancia incompleta en: LABORA.** Puede haber anuncios aún no detectados.
+**Vigilancia incompleta en: Almussafes, LABORA, València.** Puede haber anuncios aún no detectados.
 
 **El aviso para presentar la solicitud llega por correo cuando se detecta una convocatoria con plazo abierto.** Comprueba siempre el anuncio oficial antes de enviarla.
 
 ## Plazo abierto: presenta la solicitud
 
-- **Sedaví** — Anuncio oficial
-  - Plazo: 2026-12-03 a 2026-12-07; 2026-12-03 a 2026-12-07
-  - [Abrir el anuncio oficial](https://sedavi.sede.dival.es/tablondeanuncios/documento.aspx?id=133510&modo=guardar)
+No hay convocatorias con plazo abierto confirmado en las fuentes vigiladas.
 
 ## Revisar hoy: plazo sin confirmar
 
