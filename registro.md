@@ -1,8 +1,8 @@
 # Plazas de talleres: qué hacer hoy
 
-Última comprobación: 08/12/2026 18:00 (hora peninsular).
+Última comprobación: 09/12/2026 19:04 (hora peninsular).
 
-**Vigilancia incompleta en: Almussafes, LABORA.** Puede haber anuncios aún no detectados.
+**Vigilancia incompleta en: LABORA.** Puede haber anuncios aún no detectados.
 
 **El aviso para presentar la solicitud llega por correo cuando se detecta una convocatoria con plazo abierto.** Comprueba siempre el anuncio oficial antes de enviarla.
 
