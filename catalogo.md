@@ -1,6 +1,6 @@
 # Registro de talleres y convocatorias
 
-Actualizado: 09/12/2026 19:04 (hora peninsular). Fuente: documentos oficiales revisados por el vigilante.
+Actualizado: 10/12/2026 08:46 (hora peninsular). Fuente: documentos oficiales revisados por el vigilante.
 
 Proyectos aprobados: **118**. Con especialidades afines al perfil: **87**.
 
@@ -201,9 +201,9 @@ Una convocatoria solo se vincula a un expediente cuando el anuncio indica su có
 | 2026-11-13 | Ontinyent | Anuncio oficial | FOTAE/2026/38/46 | 2026-11-17 a 2026-11-19 | Plazo finalizado | [Anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=132102&modo=guardar) |
 | 2026-11-10 | València | [PDF] Descarregar edicte | Sin vinculación confirmada | Plazo por confirmar en el anuncio | revisar | [Anuncio oficial](https://sede.valencia.es/sede/edictos/download/8dabf3813b7c54c96c9f1928674eaf7ef54c1c94abe5f0ddd088c5b8f6f49aca) |
 | 2026-11-10 | València | [PDF] Descarregar edicte | Sin vinculación confirmada | Plazo por confirmar en el anuncio | revisar | [Anuncio oficial](https://sede.valencia.es/sede/edictos/download/d0c19bedc6da3d0b506f7fa1d593249d56bb2f0ce7a2603af5833b0dca2293a4) |
-| 2026-11-09 | Ontinyent | Anuncio oficial | FOTAE/2026/38/46 | Plazo por confirmar en el anuncio | revisar | [Anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=131751&modo=guardar) |
-| 2026-11-09 | Ontinyent | Anuncio oficial | FOTAE/2026/38/46 | Plazo por confirmar en el anuncio | revisar | [Anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=131749&modo=guardar) |
-| 2026-11-09 | Ontinyent | Anuncio oficial | FOTAE/2026/38/46 | Plazo por confirmar en el anuncio | revisar | [Anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=131680&modo=guardar) |
+| 2026-11-09 | Ontinyent | Anuncio oficial | FOTAE/2026/38/46 | Plazo por confirmar en el anuncio | Antiguo; vigencia por verificar | [Anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=131751&modo=guardar) |
+| 2026-11-09 | Ontinyent | Anuncio oficial | FOTAE/2026/38/46 | Plazo por confirmar en el anuncio | Antiguo; vigencia por verificar | [Anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=131749&modo=guardar) |
+| 2026-11-09 | Ontinyent | Anuncio oficial | FOTAE/2026/38/46 | Plazo por confirmar en el anuncio | Antiguo; vigencia por verificar | [Anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=131680&modo=guardar) |
 | 2026-11-04 | Ontinyent | Anuncio oficial | FOTAE/2026/38/46 | 2026-11-05 a 2026-11-09 | Plazo finalizado | [Anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=131458&modo=guardar) |
 | 2026-11-03 | Ontinyent | Anuncio oficial | FOTAE/2026/38/46 | Plazo por confirmar en el anuncio | Antiguo; vigencia por verificar | [Anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=131258&modo=guardar) |
 | 2026-10-30 | Carlet | COMUNICACIÓN DE SELECCIÓN DOCENTE EXPEDIENTE FESTA/2025/7/46 4469/2025 Subvencions Sol·licitades a Una altra Administració Anuncis COMUNICACIÓN DE SELECCIÓN DOCENTE EXPEDIENTE FESTA/2025/7/46 30/10/2026 | FESTA/2025/7/46 | Plazo por confirmar en el anuncio | Antiguo; vigencia por verificar | [Anuncio oficial](https://carlet.sedelectronica.es/preview-document/00ff8537-5b52-479f-b72b-f847033f61fe) |

@@ -1,6 +1,6 @@
 # Plazas de talleres: qué hacer hoy
 
-Última comprobación: 09/12/2026 19:04 (hora peninsular).
+Última comprobación: 10/12/2026 08:46 (hora peninsular).
 
 **Vigilancia incompleta en: LABORA.** Puede haber anuncios aún no detectados.
 
@@ -147,18 +147,6 @@ No hay convocatorias con plazo abierto confirmado en las fuentes vigiladas.
 - **Massamagrell** — Anexo I Selección Auxiliar Advo. Taller de Empleo FOTAE/2025/15/46 4429/2025 Subvenciones Solicitadas a Otra Administración Ocupació pública ANEXO I_ SELECCIÓN DE AUXILIAR ADMINISTRATIVO TALLER DE EMPLEO FOTAE/2025/15/46_ SUSTITUCIÓN HASTA FINAL DE PROYECTO 23/11/2026
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://massamagrell.sedelectronica.es/preview-document/53868250-671c-40d9-b376-d33bee9ac70c)
-
-- **Ontinyent** — Anuncio oficial
-  - Plazo: Plazo por confirmar en el anuncio
-  - [Abrir el anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=131751&modo=guardar)
-
-- **Ontinyent** — Anuncio oficial
-  - Plazo: Plazo por confirmar en el anuncio
-  - [Abrir el anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=131749&modo=guardar)
-
-- **Ontinyent** — Anuncio oficial
-  - Plazo: Plazo por confirmar en el anuncio
-  - [Abrir el anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=131680&modo=guardar)
 
 - **Ontinyent** — Anuncio oficial
   - Plazo: Plazo por confirmar en el anuncio
