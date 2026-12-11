@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T07:46:03.362831+00:00",
+  "checked_at": "2026-12-11T21:04:26.151321+00:00",
   "items": [
     {
       "entity": "LABORA",
@@ -737,7 +737,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-11-05T12:31:41.193314+00:00",
-      "last_checked": "2026-12-10T07:46:03.362831+00:00",
+      "last_checked": "2026-12-11T21:04:26.151321+00:00",
       "version": "e1467b3e5a1791113cc6c453e3efb4c4ad0bf47f334d347ef06b000a6c01e588",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
@@ -932,7 +932,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-11-05T12:31:41.193314+00:00",
-      "last_checked": "2026-12-10T07:46:03.362831+00:00",
+      "last_checked": "2026-12-11T21:04:26.151321+00:00",
       "version": "659786b9468b2809f002f59ac735d37b2dc57f8586d64b61d37dd84c88fba372",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
@@ -1802,7 +1802,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-12-03T05:14:59.359522+00:00",
-      "last_checked": "2026-12-10T07:46:03.362831+00:00",
+      "last_checked": "2026-12-11T21:04:26.151321+00:00",
       "version": "90de853fcc1444cb434f097e9336c006c5ee267d2836a9483b2b959e421ac2e5",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
@@ -2367,7 +2367,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-12-07T15:38:31.448803+00:00",
-      "last_checked": "2026-12-10T07:46:03.362831+00:00",
+      "last_checked": "2026-12-11T21:04:26.151321+00:00",
       "version": "b69477fe3f95d776bcaaba54b332f55dc50247b03df4a676810190e070009467",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
@@ -2527,8 +2527,321 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-12-09T18:04:25.169117+00:00",
-      "last_checked": "2026-12-10T07:46:03.362831+00:00",
+      "last_checked": "2026-12-11T21:04:26.151321+00:00",
       "version": "c7cd3be2339317d0eb23f50e6cba5a346b79ef0bd4445485d5f4353001153fdf",
+      "state": "pendiente_revision_por_fila",
+      "category": "revision_interna",
+      "message": "Calendario para revision de Alex: comprobar cada fila y su encaje antes de avisar a Daniel.",
+      "active_deadlines": [],
+      "profile_matches": [],
+      "calendar_review": true
+    },
+    {
+      "entity": "LABORA",
+      "kind": "pdf",
+      "url": "https://labora.gva.es/documents/d/labora/fechas-presen-documen-fotae-2026-22-pdf",
+      "label": "calendario de presentación de documentación",
+      "excerpt": "",
+      "details": {
+        "codes": [
+          "ADGD0208",
+          "ADGD0308",
+          "ADGG0208",
+          "ADGG0408",
+          "ADGG0508",
+          "ADGN0108",
+          "AGAO0108",
+          "AGAO0208",
+          "ELEE0108",
+          "ELEE0109",
+          "EOCB0108",
+          "EOCB0109",
+          "EOCB0208",
+          "EOCB0311",
+          "HOTR0208",
+          "HOTR0508",
+          "SSCB0110",
+          "SSCB0209",
+          "SSCB0211",
+          "SSCM0108",
+          "SSCS0108",
+          "SSCS0208"
+        ],
+        "deadlines": [
+          {
+            "start": "2026-10-16",
+            "end": "2026-10-20",
+            "evidence": "del 16/10/2026 al 20/10/2026"
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-10-30",
+            "evidence": "del 26/10/2026 al 30/10/2026"
+          },
+          {
+            "start": "2026-11-05",
+            "end": "2026-11-09",
+            "evidence": "del 05/11/2026 al 09/11/2026"
+          },
+          {
+            "start": "2026-11-17",
+            "end": "2026-11-19",
+            "evidence": "del 17/11/2026 al 19/11/2026"
+          },
+          {
+            "start": "2026-11-18",
+            "end": "2026-11-24",
+            "evidence": "del 18/11/2026 al 24/11/2026"
+          },
+          {
+            "start": "2026-11-24",
+            "end": "2026-11-27",
+            "evidence": "del 24/11/2026 al 27/11/2026"
+          },
+          {
+            "start": "2026-11-24",
+            "end": "2026-11-27",
+            "evidence": "del 24/11/2026 al 27/11/2026"
+          },
+          {
+            "start": "2026-11-24",
+            "end": "2026-11-27",
+            "evidence": "del 24/11/2026 al 27/11/2026"
+          },
+          {
+            "start": "2026-11-25",
+            "end": "2026-11-27",
+            "evidence": "del 25/11/2026 al 27/11/2026"
+          },
+          {
+            "start": "2026-11-25",
+            "end": "2026-11-27",
+            "evidence": "del 25/11/2026 al 27/11/2026"
+          },
+          {
+            "start": "2026-11-25",
+            "end": "2026-11-27",
+            "evidence": "del 25/11/2026 al 27/11/2026"
+          },
+          {
+            "start": "2026-11-26",
+            "end": "2026-11-30",
+            "evidence": "del 26/11/2026 al 30/11/2026"
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-03",
+            "evidence": "del 01/12/2026 al 03/12/2026"
+          },
+          {
+            "start": "2026-12-05",
+            "end": "2026-12-09",
+            "evidence": "del 05/12/2026 al 09/12/2026"
+          },
+          {
+            "start": "2026-11-30",
+            "end": "2026-12-02",
+            "evidence": "del 30/11/2026 al 02/12/2026"
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-04",
+            "evidence": "del 01/12/2026 al 04/12/2026"
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-03",
+            "evidence": "del 01/12/2026 al 03/12/2026"
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-03",
+            "evidence": "del 01/12/2026 al 03/12/2026"
+          },
+          {
+            "start": "2026-12-02",
+            "end": "2026-12-04",
+            "evidence": "del 02/12/2026 al 04/12/2026"
+          },
+          {
+            "start": "2026-12-02",
+            "end": "2026-12-09",
+            "evidence": "del 02/12/2026 al 09/12/2026"
+          },
+          {
+            "start": "2026-12-03",
+            "end": "2026-12-07",
+            "evidence": "del 03/12/2026 al 07/12/2026"
+          },
+          {
+            "start": "2026-12-10",
+            "end": "2026-12-15",
+            "evidence": "del 10/12/2026 al 15/12/2026"
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-16",
+            "evidence": "del 14/12/2026 al 16/12/2026"
+          },
+          {
+            "start": "2026-12-15",
+            "end": "2026-12-18",
+            "evidence": "del 15/12/2026 al 18/12/2026"
+          }
+        ],
+        "relative_deadlines": []
+      },
+      "first_seen": "2026-12-11T21:04:26.151321+00:00",
+      "last_checked": "2026-12-11T21:04:26.151321+00:00",
+      "version": "5f5aa2c6d3b8c61f005198f6d619f29e5714361fc6c8f351a5614cde31ef5ce6",
+      "state": "pendiente_revision_por_fila",
+      "category": "revision_interna",
+      "message": "Calendario para revision de Alex: comprobar cada fila y su encaje antes de avisar a Daniel.",
+      "active_deadlines": [],
+      "profile_matches": [],
+      "calendar_review": true
+    },
+    {
+      "entity": "LABORA",
+      "kind": "pdf",
+      "url": "https://labora.gva.es/documents/d/labora/fechas-presen-documen-talento-joven-garantia-juvenil-2026-20-pdf",
+      "label": "calendario de presentación de documentación",
+      "excerpt": "",
+      "details": {
+        "codes": [
+          "ADGD0308",
+          "ADGG0208",
+          "ADGG0408",
+          "ADGG0508",
+          "AGAO0108",
+          "AGAO0208",
+          "EOCB0109",
+          "EOCB0209",
+          "EOCB0311",
+          "SSCB0110",
+          "SSCB0209",
+          "SSCB0211"
+        ],
+        "deadlines": [
+          {
+            "start": "2026-10-19",
+            "end": "2026-10-21",
+            "evidence": "del 19/10/2026 al 21/10/2026"
+          },
+          {
+            "start": "2026-10-21",
+            "end": "2026-10-27",
+            "evidence": "del 21/10/2026 al 27/10/2026"
+          },
+          {
+            "start": "2026-10-20",
+            "end": "2026-10-22",
+            "evidence": "del 20/10/2026 al 22/10/2026"
+          },
+          {
+            "start": "2026-10-22",
+            "end": "2026-10-26",
+            "evidence": "del 22/10/2026 al 26/10/2026"
+          },
+          {
+            "start": "2026-10-26",
+            "end": "2026-10-30",
+            "evidence": "del 26/10/2026 al 30/10/2026"
+          },
+          {
+            "start": "2026-11-24",
+            "end": "2026-11-26",
+            "evidence": "del 24/11/2026 al 26/11/2026"
+          },
+          {
+            "start": "2026-11-24",
+            "end": "2026-11-26",
+            "evidence": "del 24/11/2026 al 26/11/2026"
+          },
+          {
+            "start": "2026-11-25",
+            "end": "2026-11-27",
+            "evidence": "del 25/11/2026 al 27/11/2026"
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-04",
+            "evidence": "del 01/12/2026 al 04/12/2026"
+          },
+          {
+            "start": "2026-12-02",
+            "end": "2026-12-04",
+            "evidence": "del 02/12/2026 al 04/12/2026"
+          },
+          {
+            "start": "2026-12-14",
+            "end": "2026-12-16",
+            "evidence": "del 14/12/2026 al 16/12/2026"
+          }
+        ],
+        "relative_deadlines": []
+      },
+      "first_seen": "2026-12-11T21:04:26.151321+00:00",
+      "last_checked": "2026-12-11T21:04:26.151321+00:00",
+      "version": "c74016228b65a908102d7ddf5fa95dad1cf3391f9471c1d4e7922d52acf608f1",
+      "state": "pendiente_revision_por_fila",
+      "category": "revision_interna",
+      "message": "Calendario para revision de Alex: comprobar cada fila y su encaje antes de avisar a Daniel.",
+      "active_deadlines": [],
+      "profile_matches": [],
+      "calendar_review": true
+    },
+    {
+      "entity": "LABORA",
+      "kind": "pdf",
+      "url": "https://labora.gva.es/documents/d/labora/fechas-presen-documen-fotaem-2026-5-pdf",
+      "label": "calendario de presentación de documentación",
+      "excerpt": "",
+      "details": {
+        "codes": [
+          "ADGD0308",
+          "ADGG0208",
+          "ADGG0408",
+          "ADGG0508",
+          "EOCB0109",
+          "EOCB0110",
+          "SSCI0109",
+          "SSCM0108",
+          "SSCS0108",
+          "SSCS0208"
+        ],
+        "deadlines": [
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-03",
+            "evidence": "del 01/12/2026 al 03/12/2026"
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-03",
+            "evidence": "del 01/12/2026 al 03/12/2026"
+          },
+          {
+            "start": "2026-12-01",
+            "end": "2026-12-03",
+            "evidence": "del 01/12/2026 al 03/12/2026"
+          },
+          {
+            "start": "2026-12-02",
+            "end": "2026-12-04",
+            "evidence": "del 02/12/2026 al 04/12/2026"
+          },
+          {
+            "start": "2026-12-18",
+            "end": "2026-12-24",
+            "evidence": "del 18/12/2026 al 24/12/2026"
+          }
+        ],
+        "relative_deadlines": []
+      },
+      "first_seen": "2026-12-11T21:04:26.151321+00:00",
+      "last_checked": "2026-12-11T21:04:26.151321+00:00",
+      "version": "6e5d28aac930c0073c3c29eac7c03b0a50c778c86626fcb3a07977393c383f88",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
       "message": "Calendario para revision de Alex: comprobar cada fila y su encaje antes de avisar a Daniel.",

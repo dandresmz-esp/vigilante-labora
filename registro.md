@@ -1,8 +1,8 @@
 # Plazas de talleres: qué hacer hoy
 
-Última comprobación: 10/12/2026 08:46 (hora peninsular).
+Última comprobación: 11/12/2026 22:04 (hora peninsular).
 
-**Vigilancia incompleta en: LABORA.** Puede haber anuncios aún no detectados.
+**Vigilancia incompleta en: Almussafes, LABORA.** Puede haber anuncios aún no detectados.
 
 **El aviso para presentar la solicitud llega por correo cuando se detecta una convocatoria con plazo abierto.** Comprueba siempre el anuncio oficial antes de enviarla.
 
@@ -83,6 +83,14 @@ No hay convocatorias con plazo abierto confirmado en las fuentes vigiladas.
 - **Benaguasil** — Anuncio oficial
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://benaguasil.sede.dival.es/tablondeanuncios/documento.aspx?id=133007&modo=guardar)
+
+- **Benaguasil** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://benaguasil.sede.dival.es/tablondeanuncios/documento.aspx?id=133993&modo=guardar)
+
+- **Benaguasil** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://benaguasil.sede.dival.es/tablondeanuncios/documento.aspx?id=133995&modo=guardar)
 
 - **Bétera** — EDICTO PUBLICACIÓN INSTRUCCIONES SELECCIÓN PERSONAL 3450/2026 Escuelas Taller Empleo Público SELECCIÓN PERSONAL DIRECTIVO, DOCENTE Y AUXILIAR ADMINISTRATIVO ESCUELA TALLER - FESTA 2026 23/11/2026
   - Plazo: Plazo por confirmar en el anuncio
@@ -214,14 +222,6 @@ No hay convocatorias con plazo abierto confirmado en las fuentes vigiladas.
 
 - **València** — [PDF] Descarregar edicte
   - Plazo: Plazo por confirmar en el anuncio
-  - [Abrir el anuncio oficial](https://sede.valencia.es/sede/edictos/download/8dabf3813b7c54c96c9f1928674eaf7ef54c1c94abe5f0ddd088c5b8f6f49aca)
-
-- **València** — [PDF] Descarregar edicte
-  - Plazo: Plazo por confirmar en el anuncio
-  - [Abrir el anuncio oficial](https://sede.valencia.es/sede/edictos/download/d0c19bedc6da3d0b506f7fa1d593249d56bb2f0ce7a2603af5833b0dca2293a4)
-
-- **València** — [PDF] Descarregar edicte
-  - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://sede.valencia.es/sede/edictos/download/bdd65e389babdb145621dead19096f71d3b3f8bc02ad29cedef74709178e6853)
 
 - **València** — Acta baremació provisional Docent Suport+Anglés_FESTA 2026 19 46
@@ -248,9 +248,19 @@ No hay convocatorias con plazo abierto confirmado en las fuentes vigiladas.
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://sede.valencia.es/sede/edictos/download/30d7a56e7420789a7390ae0991b6089075b755077915c3bef251baa1e96420e4)
 
+- **València** — [PDF] Descarregar edicte
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://sede.valencia.es/sede/edictos/download/90e0d665fc4c5aec975dce52145491915eff03e0dcf1c8a55a7daf251ea1e60c)
+
+- **València** — [PDF] Descarregar edicte
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://sede.valencia.es/sede/edictos/download/745749980f8365972031c56e6ca61cf74f8dd30c3616864456830e7c87f48163)
+
 ## Próximas aperturas conocidas
 
-No hay aperturas futuras confirmadas.
+- **Benaguasil** — Anuncio oficial
+  - Plazo: 2026-12-14 a 2026-12-18
+  - [Abrir el anuncio oficial](https://benaguasil.sede.dival.es/tablondeanuncios/documento.aspx?id=133991&modo=guardar)
 
 [Descargar convocatorias para Excel](https://github.com/dandresmz-esp/vigilante-labora/raw/refs/heads/estado-vigilante/plazas.csv) · [Descargar proyectos aprobados para Excel](https://github.com/dandresmz-esp/vigilante-labora/raw/refs/heads/estado-vigilante/catalogo.csv)
 
