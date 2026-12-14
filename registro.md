@@ -1,14 +1,16 @@
 # Plazas de talleres: qué hacer hoy
 
-Última comprobación: 11/12/2026 22:04 (hora peninsular).
+Última comprobación: 14/12/2026 22:07 (hora peninsular).
 
-**Vigilancia incompleta en: Almussafes, LABORA.** Puede haber anuncios aún no detectados.
+**Vigilancia incompleta en: Alaquas, Alcàsser, Alfafar, Almussafes, Ayora, Bétera, Carlet, Chiva, LABORA, La Font de la Figuera, Massamagrell, Oliva, Rafelbunyol, Ribera Baixa, Utiel, Xativa.** Puede haber anuncios aún no detectados.
 
 **El aviso para presentar la solicitud llega por correo cuando se detecta una convocatoria con plazo abierto.** Comprueba siempre el anuncio oficial antes de enviarla.
 
 ## Plazo abierto: presenta la solicitud
 
-No hay convocatorias con plazo abierto confirmado en las fuentes vigiladas.
+- **Benaguasil** — Anuncio oficial
+  - Plazo: 2026-12-14 a 2026-12-18
+  - [Abrir el anuncio oficial](https://benaguasil.sede.dival.es/tablondeanuncios/documento.aspx?id=133991&modo=guardar)
 
 ## Revisar hoy: plazo sin confirmar
 
@@ -258,9 +260,7 @@ No hay convocatorias con plazo abierto confirmado en las fuentes vigiladas.
 
 ## Próximas aperturas conocidas
 
-- **Benaguasil** — Anuncio oficial
-  - Plazo: 2026-12-14 a 2026-12-18
-  - [Abrir el anuncio oficial](https://benaguasil.sede.dival.es/tablondeanuncios/documento.aspx?id=133991&modo=guardar)
+No hay aperturas futuras confirmadas.
 
 [Descargar convocatorias para Excel](https://github.com/dandresmz-esp/vigilante-labora/raw/refs/heads/estado-vigilante/plazas.csv) · [Descargar proyectos aprobados para Excel](https://github.com/dandresmz-esp/vigilante-labora/raw/refs/heads/estado-vigilante/catalogo.csv)
 
