@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T07:49:10.959080+00:00",
+  "checked_at": "2026-12-16T19:05:27.763782+00:00",
   "items": [
     {
       "entity": "LABORA",
@@ -737,7 +737,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-11-05T12:31:41.193314+00:00",
-      "last_checked": "2026-12-16T07:49:10.959080+00:00",
+      "last_checked": "2026-12-16T19:05:27.763782+00:00",
       "version": "e1467b3e5a1791113cc6c453e3efb4c4ad0bf47f334d347ef06b000a6c01e588",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
@@ -932,7 +932,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-11-05T12:31:41.193314+00:00",
-      "last_checked": "2026-12-16T07:49:10.959080+00:00",
+      "last_checked": "2026-12-16T19:05:27.763782+00:00",
       "version": "659786b9468b2809f002f59ac735d37b2dc57f8586d64b61d37dd84c88fba372",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
@@ -1802,7 +1802,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-12-03T05:14:59.359522+00:00",
-      "last_checked": "2026-12-16T07:49:10.959080+00:00",
+      "last_checked": "2026-12-16T19:05:27.763782+00:00",
       "version": "90de853fcc1444cb434f097e9336c006c5ee267d2836a9483b2b959e421ac2e5",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
@@ -1962,7 +1962,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-12-09T18:04:25.169117+00:00",
-      "last_checked": "2026-12-16T07:49:10.959080+00:00",
+      "last_checked": "2026-12-16T19:05:27.763782+00:00",
       "version": "c7cd3be2339317d0eb23f50e6cba5a346b79ef0bd4445485d5f4353001153fdf",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
@@ -2127,7 +2127,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-12-11T21:04:26.151321+00:00",
-      "last_checked": "2026-12-16T07:49:10.959080+00:00",
+      "last_checked": "2026-12-16T19:05:27.763782+00:00",
       "version": "5f5aa2c6d3b8c61f005198f6d619f29e5714361fc6c8f351a5614cde31ef5ce6",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
@@ -2217,7 +2217,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-12-11T21:04:26.151321+00:00",
-      "last_checked": "2026-12-16T07:49:10.959080+00:00",
+      "last_checked": "2026-12-16T19:05:27.763782+00:00",
       "version": "c74016228b65a908102d7ddf5fa95dad1cf3391f9471c1d4e7922d52acf608f1",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
@@ -2275,7 +2275,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-12-11T21:04:26.151321+00:00",
-      "last_checked": "2026-12-16T07:49:10.959080+00:00",
+      "last_checked": "2026-12-16T19:05:27.763782+00:00",
       "version": "6e5d28aac930c0073c3c29eac7c03b0a50c778c86626fcb3a07977393c383f88",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
@@ -2446,7 +2446,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-12-14T21:07:25.426351+00:00",
-      "last_checked": "2026-12-16T07:49:10.959080+00:00",
+      "last_checked": "2026-12-16T19:05:27.763782+00:00",
       "version": "4d7f2e7fd95a2b0b4e5078965d6e832e28390cad9903297bd4ff46cc5a5af339",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
@@ -2546,7 +2546,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-12-14T21:07:25.426351+00:00",
-      "last_checked": "2026-12-16T07:49:10.959080+00:00",
+      "last_checked": "2026-12-16T19:05:27.763782+00:00",
       "version": "3c09751744594f67e1a3c63b3997dadfcb742c950fab806abc1f66e9709a439f",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
@@ -2609,7 +2609,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-12-14T21:07:25.426351+00:00",
-      "last_checked": "2026-12-16T07:49:10.959080+00:00",
+      "last_checked": "2026-12-16T19:05:27.763782+00:00",
       "version": "9fb97d88e4861a2453e4ac2f2851852b057a6033ff79d114789bb7a72c1f4498",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
@@ -2715,7 +2715,7 @@
         "relative_deadlines": []
       },
       "first_seen": "2026-12-15T15:34:03.139700+00:00",
-      "last_checked": "2026-12-16T07:49:10.959080+00:00",
+      "last_checked": "2026-12-16T19:05:27.763782+00:00",
       "version": "b23a2ef31a297e0d62e0d7d9cbb6dc63d201d9575b6e85c0ec93d5154f807375",
       "state": "pendiente_revision_por_fila",
       "category": "revision_interna",
