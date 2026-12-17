@@ -1,8 +1,8 @@
 # Plazas de talleres: qué hacer hoy
 
-Última comprobación: 17/12/2026 18:23 (hora peninsular).
+Última comprobación: 17/12/2026 22:24 (hora peninsular).
 
-**Vigilancia incompleta en: Alaquas, Alcàsser, Alfafar, Ayora, Bétera, Carlet, Chiva, LABORA, La Font de la Figuera, Massamagrell, Oliva, Rafelbunyol, Ribera Baixa, Utiel, València, Xativa.** Puede haber anuncios aún no detectados.
+**Vigilancia incompleta en: Alaquas, Alcàsser, Alfafar, Ayora, Bétera, Carlet, Chiva, LABORA, La Font de la Figuera, Massamagrell, Oliva, Rafelbunyol, Ribera Baixa, Utiel, Xativa.** Puede haber anuncios aún no detectados.
 
 **El aviso para presentar la solicitud llega por correo cuando se detecta una convocatoria con plazo abierto.** Comprueba siempre el anuncio oficial antes de enviarla.
 
