@@ -1,6 +1,6 @@
 # Registro de talleres y convocatorias
 
-Actualizado: 16/12/2026 20:05 (hora peninsular). Fuente: documentos oficiales revisados por el vigilante.
+Actualizado: 17/12/2026 12:07 (hora peninsular). Fuente: documentos oficiales revisados por el vigilante.
 
 Proyectos aprobados: **135**. Con especialidades afines al perfil: **94**.
 
