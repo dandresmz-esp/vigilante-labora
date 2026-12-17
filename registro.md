@@ -1,6 +1,6 @@
 # Plazas de talleres: qué hacer hoy
 
-Última comprobación: 17/12/2026 12:07 (hora peninsular).
+Última comprobación: 17/12/2026 18:23 (hora peninsular).
 
 **Vigilancia incompleta en: Alaquas, Alcàsser, Alfafar, Ayora, Bétera, Carlet, Chiva, LABORA, La Font de la Figuera, Massamagrell, Oliva, Rafelbunyol, Ribera Baixa, Utiel, València, Xativa.** Puede haber anuncios aún no detectados.
 
@@ -174,6 +174,10 @@
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=133550&modo=guardar)
 
+- **Picassent** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://picassent.sedipualba.es/tablondeanuncios/documento.aspx?id=134516&modo=guardar)
+
 - **Ribera Baixa** — PROCÉS DE SELECCIÓ DE L´EQUIP DIRECTIU I DOCENT DEL TALLER D´OCUPACIÓ LA MANCO ENS FORMA EXP FOTAE-2026-19-46 397/2026 Concessió de Subvencions Empleo Público PROCÉS DE SELECCIÓ EQUIP DIRECTIU I DOCENT-FOTAE/2026/19/46 TALLER D´OCUPACIÓ LA MANCO ENS FORMA 30/11/2026
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://mancomunitatriberabaixa.sedelectronica.es/preview-document/33be764b-6c6b-4b94-928b-2a0c8eb63631)
@@ -213,6 +217,10 @@
 - **Silla** — Anuncio oficial
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=133301&modo=guardar)
+
+- **Silla** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=134503&modo=guardar)
 
 - **València** — [PDF] Descarregar edicte
   - Plazo: Plazo por confirmar en el anuncio
@@ -264,7 +272,9 @@
 
 ## Próximas aperturas conocidas
 
-No hay aperturas futuras confirmadas.
+- **Silla** — Anuncio oficial
+  - Plazo: 2026-12-18 a 2026-12-22
+  - [Abrir el anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=134500&modo=guardar)
 
 [Descargar convocatorias para Excel](https://github.com/dandresmz-esp/vigilante-labora/raw/refs/heads/estado-vigilante/plazas.csv) · [Descargar proyectos aprobados para Excel](https://github.com/dandresmz-esp/vigilante-labora/raw/refs/heads/estado-vigilante/catalogo.csv)
 
