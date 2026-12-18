@@ -1,8 +1,8 @@
 {
-  "finished": "2026-12-17T21:24:20.621177+00:00",
-  "checked": 1025,
-  "actionable_events": 0,
-  "suppressed_events": 1,
+  "finished": "2026-12-18T10:45:29.267244+00:00",
+  "checked": 1031,
+  "actionable_events": 4,
+  "suppressed_events": 135,
   "pending_events": 0,
   "overflow": false,
   "coverage": {
@@ -99,7 +99,7 @@
     },
     "LABORA": {
       "status": "parcial",
-      "resources": 113,
+      "resources": 116,
       "failures": 5,
       "unvalidated_sources": 0,
       "retired_historical": 41
@@ -162,7 +162,7 @@
     },
     "Picassent": {
       "status": "lectura_verificada",
-      "resources": 18,
+      "resources": 21,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
@@ -231,9 +231,9 @@
       "retired_historical": 0
     },
     "València": {
-      "status": "lectura_verificada",
+      "status": "parcial",
       "resources": 33,
-      "failures": 0,
+      "failures": 3,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
@@ -252,7 +252,7 @@
       "retired_historical": 0
     }
   },
-  "delivery": "sin_novedades",
+  "delivery": "aceptada_por_SMTP_pendiente_confirmar_recepcion",
   "external_watchdog": "pendiente_de_persistir_estado",
-  "internal_reviews": 21
+  "internal_reviews": 22
 }

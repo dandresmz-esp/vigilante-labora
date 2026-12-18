@@ -1,6 +1,6 @@
 # Registro de talleres y convocatorias
 
-Actualizado: 17/12/2026 22:24 (hora peninsular). Fuente: documentos oficiales revisados por el vigilante.
+Actualizado: 18/12/2026 11:45 (hora peninsular). Fuente: documentos oficiales revisados por el vigilante.
 
 Proyectos aprobados: **135**. Con especialidades afines al perfil: **94**.
 
@@ -156,6 +156,7 @@ Una convocatoria solo se vincula a un expediente cuando el anuncio indica su có
 
 | Detectada | Entidad | Anuncio | Expediente vinculado | Plazo de solicitud | Estado | Fuente |
 |---|---|---|---|---|---|---|
+| 2026-12-18 | Picassent | Anuncio oficial | Sin vinculación confirmada | 2026-12-21 a 2026-12-23 | revisar | [Anuncio oficial](https://picassent.sedipualba.es/tablondeanuncios/documento.aspx?id=134613&modo=guardar) |
 | 2026-12-17 | Silla | Anuncio oficial | FOTAV/2026/21/46 | 2026-12-18 a 2026-12-22 | revisar | [Anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=134500&modo=guardar) |
 | 2026-12-17 | Silla | Anuncio oficial | Sin vinculación confirmada | Plazo por confirmar en el anuncio | revisar | [Anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=134503&modo=guardar) |
 | 2026-12-17 | Picassent | Anuncio oficial | Sin vinculación confirmada | Plazo por confirmar en el anuncio | revisar | [Anuncio oficial](https://picassent.sedipualba.es/tablondeanuncios/documento.aspx?id=134516&modo=guardar) |
@@ -255,4 +256,3 @@ Una convocatoria solo se vincula a un expediente cuando el anuncio indica su có
 | 2026-10-08 | Xativa | 0_BASES SELECCIÓN PERSONAL PROGRAMAS MIXTOS 2025_firmado 8362/2025 Subvencions Sol·licitades a Una altra Administració Ajudes i Subvencions CONVOCATÒRIA PÚBLICA D'OCUPACIÓ DOCENT DE REFORÇ SUPLENT. EXPEDIENT FOTAE/2025/24/46 08/10/2026 | FOTAE/2025/24/46 | Plazo por confirmar en el anuncio | Antiguo; vigencia por verificar | [Anuncio oficial](https://xativa.sedelectronica.es/preview-document/f0dd917b-700e-4970-9636-6f65c5b92e2c) |
 | 2026-10-08 | Xativa | 1. Acta de convocatoria pública de empleo_firmado_signed 8362/2025 Subvencions Sol·licitades a Una altra Administració Ajudes i Subvencions CONVOCATÒRIA PÚBLICA D'OCUPACIÓ DOCENT DE REFORÇ SUPLENT. EXPEDIENT FOTAE/2025/24/46 08/10/2026 | FOTAE/2025/24/46 | Plazo por confirmar en el anuncio | Antiguo; vigencia por verificar | [Anuncio oficial](https://xativa.sedelectronica.es/preview-document/04f6161d-99ae-4188-8548-6e79e2c59acf) |
 | 2026-10-08 | Xativa | 2. Calendario presentacion solicitudes FOTAE 2025 web LABORA (1) 8362/2025 Subvencions Sol·licitades a Una altra Administració Ajudes i Subvencions CONVOCATÒRIA PÚBLICA D'OCUPACIÓ DOCENT DE REFORÇ SUPLENT. EXPEDIENT FOTAE/2025/24/46 08/10/2026 | FOTAE/2025/24/46 | Plazo por confirmar en el anuncio | Antiguo; vigencia por verificar | [Anuncio oficial](https://xativa.sedelectronica.es/preview-document/1b2c4eb7-a8a9-4362-b768-6e7e14d1e0b7) |
-| 2026-10-08 | Xativa | 3-Anexo I TALLER EMPLEO_firmado_signed 8362/2025 Subvencions Sol·licitades a Una altra Administració Ajudes i Subvencions CONVOCATÒRIA PÚBLICA D'OCUPACIÓ DOCENT DE REFORÇ SUPLENT. EXPEDIENT FOTAE/2025/24/46 08/10/2026 | FOTAE/2025/24/46 | Plazo por confirmar en el anuncio | Antiguo; vigencia por verificar | [Anuncio oficial](https://xativa.sedelectronica.es/preview-document/15ca00dc-54bd-4616-9b89-40f93a8c7cd8) |

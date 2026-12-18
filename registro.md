@@ -1,8 +1,8 @@
 # Plazas de talleres: qué hacer hoy
 
-Última comprobación: 17/12/2026 22:24 (hora peninsular).
+Última comprobación: 18/12/2026 11:45 (hora peninsular).
 
-**Vigilancia incompleta en: Alaquas, Alcàsser, Alfafar, Ayora, Bétera, Carlet, Chiva, LABORA, La Font de la Figuera, Massamagrell, Oliva, Rafelbunyol, Ribera Baixa, Utiel, Xativa.** Puede haber anuncios aún no detectados.
+**Vigilancia incompleta en: Alaquas, Alcàsser, Alfafar, Ayora, Bétera, Carlet, Chiva, LABORA, La Font de la Figuera, Massamagrell, Oliva, Rafelbunyol, Ribera Baixa, Utiel, València, Xativa.** Puede haber anuncios aún no detectados.
 
 **El aviso para presentar la solicitud llega por correo cuando se detecta una convocatoria con plazo abierto.** Comprueba siempre el anuncio oficial antes de enviarla.
 
@@ -11,6 +11,10 @@
 - **Benaguasil** — Anuncio oficial
   - Plazo: 2026-12-14 a 2026-12-18
   - [Abrir el anuncio oficial](https://benaguasil.sede.dival.es/tablondeanuncios/documento.aspx?id=133991&modo=guardar)
+
+- **Silla** — Anuncio oficial
+  - Plazo: 2026-12-18 a 2026-12-22
+  - [Abrir el anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=134500&modo=guardar)
 
 ## Revisar hoy: plazo sin confirmar
 
@@ -272,9 +276,9 @@
 
 ## Próximas aperturas conocidas
 
-- **Silla** — Anuncio oficial
-  - Plazo: 2026-12-18 a 2026-12-22
-  - [Abrir el anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=134500&modo=guardar)
+- **Picassent** — Anuncio oficial
+  - Plazo: 2026-12-21 a 2026-12-23
+  - [Abrir el anuncio oficial](https://picassent.sedipualba.es/tablondeanuncios/documento.aspx?id=134613&modo=guardar)
 
 [Descargar convocatorias para Excel](https://github.com/dandresmz-esp/vigilante-labora/raw/refs/heads/estado-vigilante/plazas.csv) · [Descargar proyectos aprobados para Excel](https://github.com/dandresmz-esp/vigilante-labora/raw/refs/heads/estado-vigilante/catalogo.csv)
 
