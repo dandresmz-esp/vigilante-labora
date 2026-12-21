@@ -1,26 +1,22 @@
 # Plazas de talleres: qué hacer hoy
 
-Última comprobación: 18/12/2026 17:55 (hora peninsular).
+Última comprobación: 21/12/2026 13:02 (hora peninsular).
 
-**Vigilancia incompleta en: Alaquas, Alcàsser, Alfafar, Ayora, Bétera, Carlet, Chiva, LABORA, La Font de la Figuera, Massamagrell, Oliva, Rafelbunyol, Ribera Baixa, Utiel, Xativa.** Puede haber anuncios aún no detectados.
+**Vigilancia incompleta en: Alaquas, Alcàsser, Alfafar, Ayora, Bétera, Carlet, Chiva, LABORA, La Font de la Figuera, Manises, Massamagrell, Oliva, Rafelbunyol, Ribera Baixa, Silla, Utiel, Xativa.** Puede haber anuncios aún no detectados.
 
 **El aviso para presentar la solicitud llega por correo cuando se detecta una convocatoria con plazo abierto.** Comprueba siempre el anuncio oficial antes de enviarla.
 
 ## Plazo abierto: presenta la solicitud
 
-- **Benaguasil** — Anuncio oficial
-  - Plazo: 2026-12-14 a 2026-12-18
-  - [Abrir el anuncio oficial](https://benaguasil.sede.dival.es/tablondeanuncios/documento.aspx?id=133991&modo=guardar)
-
 - **Silla** — Anuncio oficial
   - Plazo: 2026-12-18 a 2026-12-22
   - [Abrir el anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=134500&modo=guardar)
 
-## Revisar hoy: plazo sin confirmar
+- **Picassent** — Anuncio oficial
+  - Plazo: 2026-12-21 a 2026-12-23
+  - [Abrir el anuncio oficial](https://picassent.sedipualba.es/tablondeanuncios/documento.aspx?id=134613&modo=guardar)
 
-- **Alzira** — Anuncio oficial
-  - Plazo: Plazo por confirmar en el anuncio
-  - [Abrir el anuncio oficial](https://www.idea-alzira.com/_files/ugd/bfeeef_bd54fc7eaf3c4e24ab5ffa46c793cae5.pdf)
+## Revisar hoy: plazo sin confirmar
 
 - **Alzira** — Anuncio oficial
   - Plazo: Plazo por confirmar en el anuncio
@@ -150,21 +146,9 @@
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://manises.sedipualba.es/tablondeanuncios/documento.aspx?id=133292&modo=guardar)
 
-- **Massamagrell** — Anexos Auxiliar Advo Taller de Empleo 4429/2025 Subvenciones Solicitadas a Otra Administración Ocupació pública Apertura de plazo de presentación de documentación de candidatos para la selección de UN AUXILIAR ADMINISTRATIVO/A del programa TALLER DE EMPLEO MOLÍ DE BAIX XIV - Expte: FOTAE/2025/15/46 19/11/2026
-  - Plazo: Plazo por confirmar en el anuncio
-  - [Abrir el anuncio oficial](https://massamagrell.sedelectronica.es/preview-document/6aebbdbe-e94f-45b8-ae45-5112ad68b48b)
-
-- **Massamagrell** — CONVOCATORIA DE SELECCIÓN AUXILIAR ADMINISTRATIVO T.E. MOLÍ DE BAIX XIV 4429/2025 Subvenciones Solicitadas a Otra Administración Ocupació pública Apertura de plazo de presentación de documentación de candidatos para la selección de UN AUXILIAR ADMINISTRATIVO/A del programa TALLER DE EMPLEO MOLÍ DE BAIX XIV - Expte: FOTAE/2025/15/46 19/11/2026
-  - Plazo: Plazo por confirmar en el anuncio
-  - [Abrir el anuncio oficial](https://massamagrell.sedelectronica.es/preview-document/0217c877-8068-4a11-9cee-4c0b56b7d7c8)
-
 - **Massamagrell** — Anexo I Selección Auxiliar Advo. Taller de Empleo FOTAE/2025/15/46 4429/2025 Subvenciones Solicitadas a Otra Administración Ocupació pública ANEXO I_ SELECCIÓN DE AUXILIAR ADMINISTRATIVO TALLER DE EMPLEO FOTAE/2025/15/46_ SUSTITUCIÓN HASTA FINAL DE PROYECTO 23/11/2026
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://massamagrell.sedelectronica.es/preview-document/53868250-671c-40d9-b376-d33bee9ac70c)
-
-- **Ontinyent** — Anuncio oficial
-  - Plazo: Plazo por confirmar en el anuncio
-  - [Abrir el anuncio oficial](https://ontinyent.sedipualba.es/tablondeanuncios/documento.aspx?id=132650&modo=guardar)
 
 - **Ontinyent** — Anuncio oficial
   - Plazo: Plazo por confirmar en el anuncio
@@ -232,26 +216,6 @@
 
 - **València** — [PDF] Descarregar edicte
   - Plazo: Plazo por confirmar en el anuncio
-  - [Abrir el anuncio oficial](https://sede.valencia.es/sede/edictos/download/7af820420a8e0cc151e17071f60dba42f3fe9f772c635bdcc9a5a06a0b1a5000)
-
-- **València** — [PDF] Descarregar edicte
-  - Plazo: Plazo por confirmar en el anuncio
-  - [Abrir el anuncio oficial](https://sede.valencia.es/sede/edictos/download/01ae3f5f758ef549711016ad29ebe4bb21b32eadf4636131f6d685577ca8897b)
-
-- **València** — [PDF] Descarregar edicte
-  - Plazo: Plazo por confirmar en el anuncio
-  - [Abrir el anuncio oficial](https://sede.valencia.es/sede/edictos/download/bdd65e389babdb145621dead19096f71d3b3f8bc02ad29cedef74709178e6853)
-
-- **València** — Acta baremació provisional Docent Suport+Anglés_FESTA 2026 19 46
-  - Plazo: Plazo por confirmar en el anuncio
-  - [Abrir el anuncio oficial](https://sede.valencia.es/sede/edictos/detalle/d0c19bedc6da3d0b506f7fa1d593249d56bb2f0ce7a2603af5833b0dca2293a4)
-
-- **València** — [PDF] Descarregar edicte
-  - Plazo: Plazo por confirmar en el anuncio
-  - [Abrir el anuncio oficial](https://sede.valencia.es/sede/edictos/download/7a6707bef9fa942be428ba17dbe202805f6632d7de4530f4850b54fd4a2d25b8)
-
-- **València** — [PDF] Descarregar edicte
-  - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://sede.valencia.es/sede/edictos/download/979f274537b9852195bb8b54ee5b252a417d438c333ed66e4a27be775c693527)
 
 - **València** — [PDF] Descarregar edicte
@@ -280,9 +244,7 @@
 
 ## Próximas aperturas conocidas
 
-- **Picassent** — Anuncio oficial
-  - Plazo: 2026-12-21 a 2026-12-23
-  - [Abrir el anuncio oficial](https://picassent.sedipualba.es/tablondeanuncios/documento.aspx?id=134613&modo=guardar)
+No hay aperturas futuras confirmadas.
 
 [Descargar convocatorias para Excel](https://github.com/dandresmz-esp/vigilante-labora/raw/refs/heads/estado-vigilante/plazas.csv) · [Descargar proyectos aprobados para Excel](https://github.com/dandresmz-esp/vigilante-labora/raw/refs/heads/estado-vigilante/catalogo.csv)
 
