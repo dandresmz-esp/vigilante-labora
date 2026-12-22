@@ -1,29 +1,29 @@
 {
-  "finished": "2026-12-21T21:14:04.129896+00:00",
-  "checked": 1053,
-  "actionable_events": 13,
-  "suppressed_events": 17,
+  "finished": "2026-12-22T11:49:09.987862+00:00",
+  "checked": 1077,
+  "actionable_events": 11,
+  "suppressed_events": 179,
   "pending_events": 0,
   "overflow": false,
   "coverage": {
     "Alaquas": {
-      "status": "parcial",
-      "resources": 39,
-      "failures": 1,
+      "status": "lectura_verificada",
+      "resources": 40,
+      "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
     "Alcàsser": {
-      "status": "parcial",
-      "resources": 32,
-      "failures": 1,
+      "status": "lectura_verificada",
+      "resources": 37,
+      "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
     "Alfafar": {
-      "status": "parcial",
-      "resources": 53,
-      "failures": 1,
+      "status": "lectura_verificada",
+      "resources": 56,
+      "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
@@ -49,9 +49,9 @@
       "retired_historical": 0
     },
     "Ayora": {
-      "status": "parcial",
+      "status": "lectura_verificada",
       "resources": 8,
-      "failures": 1,
+      "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
@@ -63,16 +63,16 @@
       "retired_historical": 0
     },
     "Bétera": {
-      "status": "parcial",
-      "resources": 47,
-      "failures": 1,
+      "status": "lectura_verificada",
+      "resources": 51,
+      "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
     "Carlet": {
-      "status": "parcial",
-      "resources": 23,
-      "failures": 1,
+      "status": "lectura_verificada",
+      "resources": 25,
+      "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
@@ -91,23 +91,23 @@
       "retired_historical": 0
     },
     "Chiva": {
-      "status": "parcial",
+      "status": "lectura_verificada",
       "resources": 6,
-      "failures": 1,
+      "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
     "LABORA": {
       "status": "parcial",
       "resources": 123,
-      "failures": 18,
+      "failures": 12,
       "unvalidated_sources": 0,
-      "retired_historical": 41
+      "retired_historical": 47
     },
     "La Font de la Figuera": {
-      "status": "parcial",
+      "status": "lectura_verificada",
       "resources": 7,
-      "failures": 1,
+      "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
@@ -119,16 +119,16 @@
       "retired_historical": 0
     },
     "Manises": {
-      "status": "lectura_verificada",
+      "status": "parcial",
       "resources": 97,
-      "failures": 0,
+      "failures": 1,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
     "Massamagrell": {
-      "status": "parcial",
-      "resources": 8,
-      "failures": 1,
+      "status": "lectura_verificada",
+      "resources": 10,
+      "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
@@ -140,9 +140,9 @@
       "retired_historical": 0
     },
     "Oliva": {
-      "status": "parcial",
-      "resources": 39,
-      "failures": 1,
+      "status": "lectura_verificada",
+      "resources": 40,
+      "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
@@ -168,9 +168,9 @@
       "retired_historical": 0
     },
     "Rafelbunyol": {
-      "status": "parcial",
+      "status": "lectura_verificada",
       "resources": 19,
-      "failures": 1,
+      "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
@@ -182,9 +182,9 @@
       "retired_historical": 0
     },
     "Ribera Baixa": {
-      "status": "parcial",
-      "resources": 42,
-      "failures": 1,
+      "status": "lectura_verificada",
+      "resources": 44,
+      "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
@@ -203,9 +203,9 @@
       "retired_historical": 0
     },
     "Silla": {
-      "status": "parcial",
-      "resources": 77,
-      "failures": 1,
+      "status": "lectura_verificada",
+      "resources": 81,
+      "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
@@ -224,23 +224,23 @@
       "retired_historical": 0
     },
     "Utiel": {
-      "status": "parcial",
-      "resources": 25,
-      "failures": 1,
-      "unvalidated_sources": 0,
-      "retired_historical": 0
-    },
-    "València": {
       "status": "lectura_verificada",
-      "resources": 33,
+      "resources": 29,
       "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },
-    "Xativa": {
+    "València": {
       "status": "parcial",
       "resources": 33,
-      "failures": 1,
+      "failures": 9,
+      "unvalidated_sources": 0,
+      "retired_historical": 0
+    },
+    "Xativa": {
+      "status": "lectura_verificada",
+      "resources": 35,
+      "failures": 0,
       "unvalidated_sources": 0,
       "retired_historical": 0
     },

@@ -1,8 +1,8 @@
 # Plazas de talleres: qué hacer hoy
 
-Última comprobación: 21/12/2026 22:14 (hora peninsular).
+Última comprobación: 22/12/2026 12:49 (hora peninsular).
 
-**Vigilancia incompleta en: Alaquas, Alcàsser, Alfafar, Ayora, Bétera, Carlet, Chiva, LABORA, La Font de la Figuera, Massamagrell, Oliva, Rafelbunyol, Ribera Baixa, Silla, Utiel, Xativa.** Puede haber anuncios aún no detectados.
+**Vigilancia incompleta en: LABORA, Manises, València.** Puede haber anuncios aún no detectados.
 
 **El aviso para presentar la solicitud llega por correo cuando se detecta una convocatoria con plazo abierto.** Comprueba siempre el anuncio oficial antes de enviarla.
 
@@ -149,6 +149,10 @@
 - **Massamagrell** — Anexo I Selección Auxiliar Advo. Taller de Empleo FOTAE/2025/15/46 4429/2025 Subvenciones Solicitadas a Otra Administración Ocupació pública ANEXO I_ SELECCIÓN DE AUXILIAR ADMINISTRATIVO TALLER DE EMPLEO FOTAE/2025/15/46_ SUSTITUCIÓN HASTA FINAL DE PROYECTO 23/11/2026
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://massamagrell.sedelectronica.es/preview-document/53868250-671c-40d9-b376-d33bee9ac70c)
+
+- **Massamagrell** — 4. PUBLICACIÓN DECRETO CONVOCATORIA DE LA SELECCIÓN Docente de Apoyo 1663/2026 Subvenciones Solicitadas a Otra Administración Ocupació pública Convocatoria selección DOCENTE DE APOYO programas FOTAE, FOTAEM Y FESTA 2026 18/12/2026
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://massamagrell.sedelectronica.es/preview-document/feb3d7d1-b6e3-460a-b7f4-d8838190892b)
 
 - **Ontinyent** — Anuncio oficial
   - Plazo: Plazo por confirmar en el anuncio
