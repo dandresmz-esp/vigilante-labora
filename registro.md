@@ -1,8 +1,8 @@
 # Plazas de talleres: qué hacer hoy
 
-Última comprobación: 22/12/2026 12:49 (hora peninsular).
+Última comprobación: 22/12/2026 20:40 (hora peninsular).
 
-**Vigilancia incompleta en: LABORA, Manises, València.** Puede haber anuncios aún no detectados.
+**Vigilancia incompleta en: Alaquas, Alcàsser, Alfafar, Ayora, Bétera, Carlet, Chiva, LABORA, La Font de la Figuera, Manises, Massamagrell, Oliva, Rafelbunyol, Ribera Baixa, Utiel, Xativa.** Puede haber anuncios aún no detectados.
 
 **El aviso para presentar la solicitud llega por correo cuando se detecta una convocatoria con plazo abierto.** Comprueba siempre el anuncio oficial antes de enviarla.
 
@@ -217,6 +217,10 @@
 - **Silla** — Anuncio oficial
   - Plazo: Plazo por confirmar en el anuncio
   - [Abrir el anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=134657&modo=guardar)
+
+- **Silla** — Anuncio oficial
+  - Plazo: Plazo por confirmar en el anuncio
+  - [Abrir el anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=134865&modo=guardar)
 
 - **València** — [PDF] Descarregar edicte
   - Plazo: Plazo por confirmar en el anuncio
