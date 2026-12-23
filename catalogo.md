@@ -1,6 +1,6 @@
 # Registro de talleres y convocatorias
 
-Actualizado: 22/12/2026 20:40 (hora peninsular). Fuente: documentos oficiales revisados por el vigilante.
+Actualizado: 23/12/2026 12:41 (hora peninsular). Fuente: documentos oficiales revisados por el vigilante.
 
 Proyectos aprobados: **135**. Con especialidades afines al perfil: **94**.
 
@@ -160,7 +160,7 @@ Una convocatoria solo se vincula a un expediente cuando el anuncio indica su có
 | 2026-12-22 | Massamagrell | 4. PUBLICACIÓN DECRETO CONVOCATORIA DE LA SELECCIÓN Docente de Apoyo 1663/2026 Subvenciones Solicitadas a Otra Administración Ocupació pública Convocatoria selección DOCENTE DE APOYO programas FOTAE, FOTAEM Y FESTA 2026 18/12/2026 | Sin vinculación confirmada | Plazo por confirmar en el anuncio | revisar | [Anuncio oficial](https://massamagrell.sedelectronica.es/preview-document/feb3d7d1-b6e3-460a-b7f4-d8838190892b) |
 | 2026-12-18 | Silla | Anuncio oficial | FOTAV/2026/21/46 | Plazo por confirmar en el anuncio | revisar | [Anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=134657&modo=guardar) |
 | 2026-12-18 | Picassent | Anuncio oficial | Sin vinculación confirmada | 2026-12-21 a 2026-12-23 | revisar | [Anuncio oficial](https://picassent.sedipualba.es/tablondeanuncios/documento.aspx?id=134613&modo=guardar) |
-| 2026-12-17 | Silla | Anuncio oficial | FOTAV/2026/21/46 | 2026-12-18 a 2026-12-22 | revisar | [Anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=134500&modo=guardar) |
+| 2026-12-17 | Silla | Anuncio oficial | FOTAV/2026/21/46 | 2026-12-18 a 2026-12-22 | Plazo finalizado | [Anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=134500&modo=guardar) |
 | 2026-12-17 | Silla | Anuncio oficial | Sin vinculación confirmada | Plazo por confirmar en el anuncio | revisar | [Anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=134503&modo=guardar) |
 | 2026-12-17 | Picassent | Anuncio oficial | Sin vinculación confirmada | Plazo por confirmar en el anuncio | revisar | [Anuncio oficial](https://picassent.sedipualba.es/tablondeanuncios/documento.aspx?id=134516&modo=guardar) |
 | 2026-12-15 | València | [PDF] Descarregar edicte | Sin vinculación confirmada | Plazo por confirmar en el anuncio | revisar | [Anuncio oficial](https://sede.valencia.es/sede/edictos/download/b0540e683045f6136c113a8d0609ed5d9b3f2b02092c68cc794c279ed1aae048) |

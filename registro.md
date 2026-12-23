@@ -1,16 +1,12 @@
 # Plazas de talleres: qué hacer hoy
 
-Última comprobación: 22/12/2026 20:40 (hora peninsular).
+Última comprobación: 23/12/2026 12:41 (hora peninsular).
 
 **Vigilancia incompleta en: Alaquas, Alcàsser, Alfafar, Ayora, Bétera, Carlet, Chiva, LABORA, La Font de la Figuera, Manises, Massamagrell, Oliva, Rafelbunyol, Ribera Baixa, Utiel, Xativa.** Puede haber anuncios aún no detectados.
 
 **El aviso para presentar la solicitud llega por correo cuando se detecta una convocatoria con plazo abierto.** Comprueba siempre el anuncio oficial antes de enviarla.
 
 ## Plazo abierto: presenta la solicitud
-
-- **Silla** — Anuncio oficial
-  - Plazo: 2026-12-18 a 2026-12-22
-  - [Abrir el anuncio oficial](https://silla.sede.dival.es/tablondeanuncios/documento.aspx?id=134500&modo=guardar)
 
 - **Picassent** — Anuncio oficial
   - Plazo: 2026-12-21 a 2026-12-23
